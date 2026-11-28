@@ -33,10 +33,14 @@ def publish(document, review, root):
         kind, journal, year, title, tags, note, source, image, credit, licence, meta = row
         published = date.fromisoformat(meta['issueDate'] if kind == 'cover' else meta['published'])
         identity = meta['doi'].casefold()
+        width, height = meta['width'], meta['height']
+        # A wide multipanel figure can remain readable at its original aspect ratio.
+        wide_figure = kind == 'figures' and width >= 2000 and height >= 500
+        readable = min(width, height) >= 650 or wide_figure
         if (kind not in {'abstract', 'figures', 'cover'} or year != 2025 or published.year != year
                 or journal not in registered or not all((title, tags, note, credit, meta['titleEn'], meta['noteEn']))
                 or licence not in {'by', 'by-nc', 'by-nc-nd', 'pd'} or not source.startswith('https://')
-                or not image.startswith('https://') or not identity or min(meta['width'], meta['height']) < 650):
+                or not image.startswith('https://') or not identity or not readable):
             raise ValueError(f'Invalid reviewed entry: {source}')
         if source in known or identity in known:
             continue
