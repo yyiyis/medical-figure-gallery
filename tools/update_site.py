@@ -282,6 +282,11 @@ def publish_priority_2025(document, root):
     from publish_2025 import publish
     return publish(document, json.loads(manifest.read_text(encoding='utf-8')), root)
 
+# Render tag lists from recent reviews and pipe-separated tags from earlier entries.
+legacy_tag_renderer = "    for (const keyword of keywords.split('|')) tags.append(el('li','',keyword));"
+if legacy_tag_renderer in document:
+    replace_once(legacy_tag_renderer, "    const entries = Array.isArray(keywords) ? keywords : keywords.split('|');\n    for (const keyword of entries) tags.append(el('li','',keyword));")
+
 document = improve_previews(document, root)
 document = publish_priority_2025(document, root)
 page.write_text(document, encoding='utf-8')
