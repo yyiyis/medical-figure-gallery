@@ -4,6 +4,9 @@
   if (!title || document.querySelector('#gallery-language')) return;
 
   const exact = new Map([
+    ['按发表时间排序', 'Sort by publication date'],
+    ['发表时间 · 从新到旧', 'Publication date · Newest first'],
+    ['发表时间 · 从旧到新', 'Publication date · Oldest first'],
     ['医学期刊图集', 'Medical Figure Gallery'],
     ['浏览图文摘要、正文组图和期刊封面。点图可在本页放大。', 'Browse graphical abstracts, article figures, and journal covers. Select a figure to enlarge it.'],
     ['本图集整理已公开发表的文献图表，供个人学习与科研作图参考。每张图标明出处及适用许可，转载或商用请遵循相应条款。', 'This gallery brings together published research figures for personal study and reference. Each image lists its source and applicable licence. Follow the licence terms when reusing an image.'],
@@ -1868,12 +1871,17 @@
     const doi = extra?.doi?.toLowerCase() ?? directDoi ?? (natureId && '10.1038/' + natureId);
     return mapping[doi] ?? mapping[path];
   }
-  function formatDate(item) {
+  function publicationDate(item) {
     const [kind, , year, , , , url, , , , extra] = item;
     const reviewed = lookup(reviewedDates, url, extra);
     const published = kind === 'cover' ? extra?.issueDate || reviewed : extra?.published || reviewed;
-    const match = /^(\d{4})-(0[1-9]|1[0-2])(?:-\d{2})?$/.exec(published ?? '');
-    return match ? match[1] + '年' + Number(match[2]) + '月' : String(year ?? '');
+    return /^\d{4}-(0[1-9]|1[0-2])(?:-\d{2})?$/.test(published ?? '')
+      ? published
+      : String(year ?? '');
+  }
+  function formatDate(item) {
+    const [year, month] = publicationDate(item).split('-');
+    return month ? year + '年' + Number(month) + '月' : year;
   }
   const facets = [
     ['主题', '全部主题', [
@@ -2024,5 +2032,5 @@
       return matches(record,query) && selects.every((select,i) => !select.value || record.features[i].includes(select.value));
     };
   }
-  globalThis.GallerySearch = {describe,matches,setup,formatDate};
+  globalThis.GallerySearch = {describe,matches,setup,formatDate,publicationDate};
 })();
