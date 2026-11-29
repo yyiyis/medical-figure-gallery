@@ -1,4 +1,4 @@
-"""Publish individually reviewed figures from the 2025 archive."""
+"""Publish individually reviewed figures from the gallery archives."""
 from datetime import date
 import json
 from pathlib import Path
@@ -8,10 +8,11 @@ from scan_gallery import json_section, set_section
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / 'data/reviews/2025-figures.json'
+ARCHIVE_MANIFEST = ROOT / 'data/reviews/2023-2024-priority-figures.json'
 CATALOGUE = ROOT / 'index.html'
 
 
-def publish(document, review, root):
+def publish(document, review, root, *, years=(2025,)):
     catalogue = json_section(document, 'catalog')
     registry = json_section(document, 'journal-registry')
     registered = {journal['name'] for group in registry['groups'] for journal in group['journals']}
@@ -37,7 +38,7 @@ def publish(document, review, root):
         # A wide multipanel figure can remain readable at its original aspect ratio.
         wide_figure = kind == 'figures' and width >= 2000 and height >= 500
         readable = min(width, height) >= 650 or wide_figure
-        if (kind not in {'abstract', 'figures', 'cover'} or year != 2025 or published.year != year
+        if (kind not in {'abstract', 'figures', 'cover'} or year not in years or published.year != year
                 or journal not in registered or not all((title, tags, note, credit, meta['titleEn'], meta['noteEn']))
                 or licence not in {'by', 'by-nc', 'by-nc-nd', 'pd'} or not source.startswith('https://')
                 or not image.startswith('https://') or not identity or not readable):
@@ -50,21 +51,28 @@ def publish(document, review, root):
         known.update((source, identity))
         added.append(result)
 
-    if added:
-        existing_2025 = next((i for i, row in enumerate(catalogue) if row[2] == 2025), len(catalogue))
-        catalogue[existing_2025:existing_2025] = sorted(
-            added, key=lambda row: row[10].get('published', row[10].get('issueDate', '')), reverse=True
+    for year in sorted({row[2] for row in added}, reverse=True):
+        first = next((i for i, row in enumerate(catalogue) if row[2] == year), len(catalogue))
+        catalogue[first:first] = sorted(
+            (row for row in added if row[2] == year),
+            key=lambda row: row[10].get('published', row[10].get('issueDate', '')),
+            reverse=True,
         )
-    print(f'Added {len(added)} individually reviewed 2025 figures.', flush=True)
+    coverage = ', '.join(str(year) for year in years)
+    print(f'Added {len(added)} individually reviewed figures for {coverage}.', flush=True)
     return set_section(document, 'catalog', catalogue)
 
 
 def main():
-    if MANIFEST.exists():
-        document = CATALOGUE.read_text(encoding='utf-8')
-        updated = publish(document, json.loads(MANIFEST.read_text(encoding='utf-8')), ROOT)
-        if updated != document:
-            CATALOGUE.write_text(updated, encoding='utf-8')
+    batches = ((MANIFEST, (2025,)), (ARCHIVE_MANIFEST, (2024, 2023)))
+    document = CATALOGUE.read_text(encoding='utf-8')
+    updated = document
+    for manifest, years in batches:
+        if manifest.is_file():
+            review = json.loads(manifest.read_text(encoding='utf-8'))
+            updated = publish(updated, review, ROOT, years=years)
+    if updated != document:
+        CATALOGUE.write_text(updated, encoding='utf-8')
 
 
 if __name__ == '__main__':
