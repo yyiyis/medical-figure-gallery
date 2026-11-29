@@ -28,7 +28,7 @@ if (root / 'assets' / 'gallery-style.css').is_file() and 'href="assets/gallery-s
     )
     replace_once(" + imagesPerJournal.size + ' 刊可预览';", " + covered + ' 刊可预览';")
 
-if (root / 'assets' / 'gallery-search.js').is_file() and 'src="assets/gallery-search.js"' not in document:
+if (root / 'assets' / 'gallery-search.js').is_file() and 'src="assets/gallery-search.js' not in document:
     replace_once('<script>(function gallery() {',
                  '<script src="assets/gallery-search.js"></script>\n<script>(function gallery() {')
     replace_once('placeholder="搜索研究主题、期刊或作图方式"', 'placeholder="搜索，例如 UKB、组学或桑基图"')
@@ -286,6 +286,88 @@ def publish_priority_2025(document, root):
 legacy_tag_renderer = "    for (const keyword of keywords.split('|')) tags.append(el('li','',keyword));"
 if legacy_tag_renderer in document:
     replace_once(legacy_tag_renderer, "    const entries = Array.isArray(keywords) ? keywords : keywords.split('|');\n    for (const keyword of entries) tags.append(el('li','',keyword));")
+
+# Keep date display, date sorting, and both interface languages on the same data.
+def update_publication_sort():
+    sort_id = 'publication-sort'
+    if f'id="{sort_id}"' in document:
+        return
+
+    search_path = root / 'assets' / 'gallery-search.js'
+    search_source = search_path.read_text(encoding='utf-8')
+    old_date = r"""  function formatDate(item) {
+    const [kind, , year, , , , url, , , , extra] = item;
+    const reviewed = lookup(reviewedDates, url, extra);
+    const published = kind === 'cover' ? extra?.issueDate || reviewed : extra?.published || reviewed;
+    const match = /^(\d{4})-(0[1-9]|1[0-2])(?:-\d{2})?$/.exec(published ?? '');
+    return match ? match[1] + '年' + Number(match[2]) + '月' : String(year ?? '');
+  }"""
+    new_date = r"""  function publicationDate(item) {
+    const [kind, , year, , , , url, , , , extra] = item;
+    const reviewed = lookup(reviewedDates, url, extra);
+    const published = kind === 'cover' ? extra?.issueDate || reviewed : extra?.published || reviewed;
+    return /^\d{4}-(0[1-9]|1[0-2])(?:-\d{2})?$/.test(published ?? '')
+      ? published
+      : String(year ?? '');
+  }
+  function formatDate(item) {
+    const [year, month] = publicationDate(item).split('-');
+    return month ? year + '年' + Number(month) + '月' : year;
+  }"""
+    export = '  globalThis.GallerySearch = {describe,matches,setup,formatDate};'
+    translations = '  const exact = new Map([\n'
+    if any(search_source.count(part) != 1 for part in (old_date, export, translations)):
+        raise ValueError('Expected one publication-date or translation definition')
+    search_source = search_source.replace(old_date, new_date, 1)
+    search_source = search_source.replace(export, export.replace('formatDate', 'formatDate,publicationDate'), 1)
+    search_source = search_source.replace(
+        translations,
+        translations
+        + "    ['按发表时间排序', 'Sort by publication date'],\n"
+        + "    ['发表时间 · 从新到旧', 'Publication date · Newest first'],\n"
+        + "    ['发表时间 · 从旧到新', 'Publication date · Oldest first'],\n",
+        1,
+    )
+
+    reset_button = '      <button class="plain" id="reset" type="button">清除筛选</button>'
+    replace_once(
+        reset_button,
+        f'''      <select id="{sort_id}" aria-label="按发表时间排序" aria-controls="gallery">
+        <option value="newest">发表时间 · 从新到旧</option>
+        <option value="oldest">发表时间 · 从旧到新</option>
+      </select>
+''' + reset_button,
+    )
+    journal_control = "  const journal = document.querySelector('#journal');"
+    replace_once(journal_control, journal_control + f"\n  const sort = document.querySelector('#{sort_id}');")
+    setup = "  const matchesFigure = GallerySearch.setup(items, document.querySelector('#reset'), render);"
+    replace_once(setup, setup + "\n  const publicationDates = new Map(items.map(item => [item, GallerySearch.publicationDate(item)]));")
+    results_end = '      && (!journal.value || journal.value === item[1]) && matchesFigure(item, search.value));'
+    replace_once(results_end, results_end + """
+    const direction = sort.value === 'oldest' ? 1 : -1;
+    results.sort((a,b) => direction * publicationDates.get(a).localeCompare(publicationDates.get(b)));""")
+    on_journal_change = "  journal.addEventListener('change',render);"
+    replace_once(on_journal_change, on_journal_change + "\n  sort.addEventListener('change',render);")
+
+    # Row order keeps the next date next to the previous one on wide screens.
+    replace_once(
+        '  #gallery {column-width:480px; column-gap:20px}',
+        '  #gallery {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr)); gap:20px; align-items:start}',
+    )
+    replace_once('column-count:1; column-width:auto; max-width:1180px',
+                 'grid-template-columns:minmax(0,1fr); max-width:1180px')
+    replace_once('width:100%; break-inside:avoid; overflow:hidden; margin:0 0 20px;',
+                 'width:100%; min-width:0; overflow:hidden; margin:0;')
+    replace_once(
+        'src="assets/gallery-search.js"',
+        'src="assets/gallery-search.js?v=publication-sort"',
+    )
+    search_path.write_text(search_source, encoding='utf-8')
+
+
+update_publication_sort()
+
+
 
 document = improve_previews(document, root)
 document = publish_priority_2025(document, root)
