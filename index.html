@@ -836,7 +836,8 @@
     const content = el('div','card-content');
     content.append(el('p','meta',[types[kind],name,GallerySearch.formatDate(item)].filter(Boolean).join(' · ')), el('h2','',title), el('p','note',note));
     const tags = el('ul','tags');
-    for (const keyword of keywords.split('|')) tags.append(el('li','',keyword));
+    const entries = Array.isArray(keywords) ? keywords : keywords.split('|');
+    for (const keyword of entries) tags.append(el('li','',keyword));
     content.append(tags);
     const source = el('div','source');
     source.append(link('原始出处 ↗',url));
