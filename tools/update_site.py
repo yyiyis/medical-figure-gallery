@@ -153,5 +153,135 @@ old_innovation = 'https://data.the-innovation.org//innovation-data/medicine/2026
 if old_innovation in document:
     replace_once(old_innovation, old_innovation.replace('.org//', '.org/'))
 
+
+# Keep the public journal list and the weekly search scope aligned.
+JOURNAL_SCOPE_ADDITIONS = {'心血管病学': [['Nature Cardiovascular Research', 'Nat Cardiovasc Res'], ['European Heart Journal – Cardiovascular Imaging', 'Eur Heart J Cardiovasc Imaging'], ['Nature Reviews Cardiology', 'Nat Rev Cardiol']], '流行病学与公共卫生': [['The Lancet Global Health', 'Lancet Glob Health'], ['Nature Human Behaviour', 'Nat Hum Behav']], '环境健康': [['One Earth', 'One Earth']], '神经病学与脑健康': [], '呼吸医学': [['The Lancet Respiratory Medicine', 'Lancet Respir Med']], '数字医学': [['Nature Biomedical Engineering', 'Nat Biomed Eng']], '综合医学': [['Med', 'Med (N Y)'], ['Communications Medicine', 'Commun Med (Lond)'], ['Nature Reviews Disease Primers', 'Nat Rev Dis Primers']], '综合科学与生命科学': [['The Innovation Life', None]], '儿科学': [['JAMA Pediatrics', 'JAMA Pediatr'], ['The Lancet Child & Adolescent Health', 'Lancet Child Adolesc Health']], '精神医学': [['Nature Mental Health', 'Nat Ment Health'], ['The Lancet Psychiatry', 'Lancet Psychiatry'], ['JAMA Psychiatry', 'JAMA Psychiatry']], '肿瘤学': [['The Lancet Oncology', 'Lancet Oncol'], ['JAMA Oncology', 'JAMA Oncol']]}
+JOURNAL_SCOPE_ISSNS = {'One Earth': '2590-3330', 'The Innovation Life': '2959-8761'}
+SUPPLEMENTARY_SOURCES = set(['BMJ Open', 'JACC: Advances', 'JACC: Asia', 'European Heart Journal Open', 'JACC: Clinical Electrophysiology', 'Journal of the American Heart Association', 'Heart', 'Journal of Epidemiology and Community Health', 'Social Science & Medicine', 'Environmental Research', 'Environmental Health', 'GeroScience', 'npj Aging', 'Metabolism', 'Brain Health', 'Thorax', 'Clinical Infectious Diseases', 'PLOS Digital Health', 'Journal of Medical Internet Research', 'Genome Biology', 'Metabolomics', 'Journal of Proteome Research', 'Nature Reviews Cardiology', 'Nature Reviews Disease Primers'])
+SELECTION_TEXT = [['期刊怎么选', '重点跟踪综合医学主刊、能代表专科研究的旗舰子刊，以及流行病学、公共卫生、环境健康和组学的重要刊源。排序看它们与图集主题的关系、图形表达的多样性，以及现有图集中同类例子的多少。专题补充刊源用于定向查找有特色的图。', 'How journals are selected', 'Priority goes to major general medical journals, leading specialty titles, and relevant sources in epidemiology, public health, environmental health and omics. Relevance, variety of visual approaches and overlap with the current collection guide the search. Additional journals are checked for particular topics.'], ['文章怎么选', '用期刊目录和文章索引找候选，再回到出版社页面、图注和全文核对。优先查看人群队列、多队列比较、试验或自然实验、疾病负担和组学研究。先问文章有没有一个值得借鉴的表达问题，例如如何画随访时间、并列不同人群，或把多层测量接到同一结局。', 'How papers are selected', 'Journal contents and article indexes provide leads. Publisher pages, captions and full text are checked next. The focus is on cohorts, cross-cohort comparisons, trials and natural experiments, burden-of-disease studies and omics. Each paper should offer a visual problem worth learning from, such as showing follow-up or comparing several populations.'], ['图怎么选', '图文摘要看人群、设计和结果能否顺着图读懂。正文组图看各面板有没有清楚的分工，比较尺度、配色和标注能否迁移到别的研究。封面看构图与主题的关系。重复的模板、常规统计图和泛用素材配图通常略过。', 'How figures are selected', 'Graphical abstracts should make the study population, design and findings easy to follow. For article figures, the panels should have clear roles, with scales, colour or annotation worth adapting to another study. Covers should make a clear visual connection to the issue theme. Repeated templates, routine plots and generic stock images are usually passed over.'], ['发布前核对什么', '逐图打开原件，核对放大后文字是否看得清、出处、署名和图件许可，留意第三方素材的单独版权。文章按首次线上发表日期归年，封面按期次归档。符合条件的原图和中英作图说明一起上线。', 'What is checked before publication', 'The original file is opened to check legibility at full size, attribution and the licence for the specific figure, including third-party material. Articles are dated by first online publication and covers by issue. Eligible originals are published with a short note in Chinese and English.']]
+NEW_SCOPE_LABELS = {'儿科学': 'Paediatrics', '精神医学': 'Psychiatry', '肿瘤学': 'Oncology'}
+
+
+def update_selection_interface():
+    global document
+    registry_section = re.search(r'(<script id="journal-registry"[^>]*>)(.*?)(</script>)', document, re.S)
+    registry_data = json.loads(registry_section[2])
+    groups_by_title = {group['title']: group for group in registry_data['groups']}
+    journals_by_name = {journal['name']: journal for group in registry_data['groups'] for journal in group['journals']}
+
+    for title, journal_specs in JOURNAL_SCOPE_ADDITIONS.items():
+        if title not in groups_by_title:
+            group = {'title': title, 'journals': []}
+            registry_data['groups'].append(group)
+            groups_by_title[title] = group
+        for journal_name, medline_title in journal_specs:
+            if journal_name in journals_by_name:
+                continue
+            journal = {'name': journal_name, 'pubmed': medline_title}
+            if journal_name in JOURNAL_SCOPE_ISSNS:
+                journal['issn'] = JOURNAL_SCOPE_ISSNS[journal_name]
+            groups_by_title[title]['journals'].append(journal)
+            journals_by_name[journal_name] = journal
+
+    for journal_name in SUPPLEMENTARY_SOURCES:
+        journals_by_name[journal_name]['collectionTier'] = 'supplementary'
+
+    new_registry = '\n' + json.dumps(registry_data, ensure_ascii=False, indent=2) + '\n'
+    document = document[:registry_section.start(2)] + new_registry + document[registry_section.end(2):]
+
+    if 'id="selection-policy"' not in document:
+        def lang_span(text, language):
+            return f'<span data-editorial-lang="{language}">{text}</span>'
+
+        visible_sections = []
+        for lang, title_index, body_index in [('zh', 0, 1), ('en', 2, 3)]:
+            sections = ''.join(
+                f'<section><h2>{values[title_index]}</h2><p>{values[body_index]}</p></section>'
+                for values in SELECTION_TEXT
+            )
+            visible_sections.append(f'<div class="selection-sections" data-editorial-lang="{lang}">{sections}</div>')
+        summary = lang_span('收录标准', 'zh') + lang_span('Selection criteria', 'en')
+        methods = (
+            '<details class="scope" id="selection-policy">\n'
+            f'    <summary><strong>{summary}</strong></summary>\n'
+            '    <div class="scope-body">' + ''.join(visible_sections) + '</div>\n'
+            '  </details>\n  '
+        )
+        replace_once('<details class="scope" id="journal-scope">', methods + '<details class="scope" id="journal-scope">')
+        editor_css = """
+  html[lang="en"] [data-editorial-lang="zh"], html:not([lang="en"]) [data-editorial-lang="en"] {display:none}
+  .selection-sections {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px 28px}
+  .selection-sections h2 {font-size:1rem; margin:0 0 4px}
+  .selection-sections p {line-height:1.65; margin:0}
+  #supplementary-scope {margin-top:14px}
+  #supplementary-scope > summary {cursor:pointer}
+  #supplementary-groups {margin-top:10px}
+  @media(max-width:700px) {.selection-sections {grid-template-columns:1fr}}
+"""
+        replace_once('</style>', editor_css + '</style>')
+        old_scope_intro = '<p>按学科浏览期刊。已收录的图片可在本页查看。</p>'
+        new_scope_intro = (
+            '<p>' + lang_span('按学科浏览重点跟踪期刊。专题补充刊源见下方。', 'zh')
+            + lang_span('Browse journals prioritised for monitoring by specialty. Additional sources are listed below.', 'en') + '</p>'
+        )
+        replace_once(old_scope_intro, new_scope_intro)
+        groups_markup = '<div id="scope-groups" class="scope-grid"></div>'
+        supplemental = (
+            '<details id="supplementary-scope">'
+            '<summary>' + lang_span('专题补充刊源', 'zh') + lang_span('Additional sources', 'en')
+            + '</summary><div id="supplementary-groups" class="scope-grid"></div></details>'
+        )
+        replace_once(groups_markup, groups_markup + '\n      ' + supplemental)
+
+        old_start = '    const groups = registry.groups.map(group => {'
+        old_heading = "      section.append(el('h2','',group.title),list);"
+        old_loop = '      for (const journal of group.journals) {'
+        old_render = "    document.querySelector('#scope-groups').replaceChildren(...groups);"
+        replace_once(old_start,
+                     '''    const groupsFor = tier => registry.groups.flatMap(group => {
+      const journals = group.journals.filter(entry => (entry.collectionTier ?? 'priority') === tier);
+      if (!journals.length) return [];''')
+        title_map = json.dumps(NEW_SCOPE_LABELS, ensure_ascii=False)
+        replace_once(old_heading,
+                     '''      const heading = el('h2','',group.title);
+      const labels = ''' + title_map + ''';
+      if (labels[group.title]) {
+        const local = el('span','',group.title);
+        const translated = el('span','',labels[group.title]);
+        local.dataset.editorialLang = 'zh';
+        translated.dataset.editorialLang = 'en';
+        heading.replaceChildren(local, translated);
+      }
+      section.append(heading,list);''')
+        replace_once(old_loop, '      for (const journal of journals) {')
+        replace_once("      return section;\n    });\n" + old_render,
+                     '''      return [section];
+    });
+    document.querySelector('#scope-groups').replaceChildren(...groupsFor('priority'));
+    document.querySelector('#supplementary-groups').replaceChildren(...groupsFor('supplementary'));''')
+
+
+update_selection_interface()
+
+
+
+if 'id="source-only-label"' not in document:
+    previous_label = '<label><input id="all-sources" type="checkbox">包含仅有出处的条目</label>'
+    current_label = (
+        '<label id="source-only-label"><input id="all-sources" type="checkbox">'
+        '<span data-editorial-lang="zh">同时显示只有原文链接的条目</span>'
+        '<span data-editorial-lang="en">Also show entries with a source link only</span></label>'
+    )
+    replace_once(previous_label, current_label)
+
+def publish_priority_2025(document, root):
+    manifest = root / 'data/reviews/2025-priority-figures.json'
+    if not manifest.is_file():
+        return document
+
+    from publish_2025 import publish
+    return publish(document, json.loads(manifest.read_text(encoding='utf-8')), root)
+
 document = improve_previews(document, root)
+document = publish_priority_2025(document, root)
 page.write_text(document, encoding='utf-8')
