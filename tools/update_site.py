@@ -371,4 +371,126 @@ update_publication_sort()
 
 document = improve_previews(document, root)
 document = publish_priority_2025(document, root)
+# Update selection criteria, cover references, and the default home-page order.
+def update_editorial_presentation():
+    global document
+    if 'id="cover-sources"' in document:
+        return
+
+    from html import escape
+    from preview_gallery import IMAGE_HOSTS, archive_image
+    from scan_gallery import json_section, set_section
+
+    rules = json.loads(r'''[["期刊与题材","优先查 NEJM、The Lancet、JAMA、The BMJ，及 EHJ、JACC、CNS 主刊和医学旗舰子刊。定向查流行病学、公共卫生、环境健康和组学刊源。人群比较、临床问题、生命历程和多组学整合优先。按期卷、图注和出版社原图确认条目类型。","Journals and topics","Start with NEJM, The Lancet, JAMA, The BMJ, EHJ, JACC, Cell, Nature, Science, and their leading medical titles. Search epidemiology, public health, environmental health, and omics journals for specific topics. Priority goes to population comparisons, clinical questions, life-course studies, and multi-omics integration. Verify the issue, caption, and publisher image."],["图文摘要","以原刊标注的 Graphical Abstract、Central Illustration 或 Visual Abstract 为准。原创研究优先选能在一页读出人群、比较和主要结果的图。综述优先选能把多类证据组织成清晰路径的图。同一篇有多个版本时，优先展示信息完整、放大清楚的正式版本。","Graphical abstracts","Use the journal’s designation of graphical abstract, central illustration, or visual abstract. For original studies, favour a one-page account of the population, comparison, and key result. For reviews, look for a clear path through different types of evidence. When several versions exist, choose the legible, complete version of record."],["正文组图","要能说出一个可照着用的画法。例如用一条时间轴对齐暴露窗与随访、用同一比例尺比较不同队列、用同一配色连接暴露和多个结局。各面板应有明确分工。重复同一种曲线或森林图的常规组图通常略过。","Article figures","Each selection should demonstrate a reusable technique, such as aligning exposure and follow-up on a timeline, using a shared scale across cohorts, or using consistent colours to connect exposures with outcomes. Each panel should serve a clear role. Routine grids of similar curves or forest plots are usually passed over."],["期刊封面","从正式期次和封面说明中核对。优先选用科学插画、摄影或视觉隐喻讲清期次主题的封面，常规配图和重复构图略过。同刊同一画法留一例，首批每刊最多展示三例。保留可核实的原刊出处，并明确标识所展示的是整封还是封面原作。","Journal covers","Verify the final issue and its cover note. Favour scientific illustration, photography, or metaphor that conveys the issue’s theme. Pass over generic imagery and repeated compositions. Keep one example per visual approach and up to three per journal in the initial display. Link to the original issue and label the displayed image as either the full cover or the artwork used on it."],["清晰度与许可","新收录图片通常要求短边至少 650 像素。横向正文组图可用至少 2,000 × 500 像素的原图，放大后须能读清最小的轴标和图例。站内展示需核实图件本身的许可和署名，含第三方素材的例子逐件核对。封面授权未核实的精选可从原刊链接查看。","Legibility and reuse","New images generally need a short edge of at least 650 pixels. Wide article figures may use originals of at least 2,000 × 500 pixels if the smallest labels and legends are legible at full size. Verify reuse rights and credit for each image, including third-party material. Selected covers with unverified reuse rights are available through the publisher link."],["整理与更新","文章按首次上线时间归档，封面按期次日期。按 DOI 和图号查重。首页精选按刊源和作图方式搭配，日期排序可在下拉菜单中切换。每张精选配一句说明，点出最值得借鉴的构图、配色、比较或标注。","Dates and home-page selection","Use first online publication dates for articles and issue dates for covers. Check for duplicates by DOI and figure number. Home-page picks combine journals and visual approaches, with date sorting available in the menu. Each selected item describes a specific choice of composition, colour, comparison, or annotation."]]''')
+    references = json.loads(r'''[["Nature Aging","2026.11","共同建造一座雕像","把社会条件的累积影响变成多人共同建造雕像的场景。","Building a statue together","A shared sculpture gives social determinants a concrete visual metaphor.","https://www.nature.com/nataging/volumes/6/issues/11"],["Nature Medicine","2025.12","用年轮画生命历程","用年轮的同心结构表现时间累积，再用径向线索引出生物年龄。","Life course in tree rings","Concentric rings convey accumulated time, with radial marks leading into the idea of biological age.","https://www.nature.com/nm/volumes/31/issues/12"],["Cell Reports Medicine","2025.10","极端长寿的双重特征","围绕一位超级百岁老人并置衰老与年轻特征，突出这项研究的核心张力。","Two sides of extreme longevity","The cover centres a supercentenarian and juxtaposes features of advanced age and youth.","https://www.linkedin.com/posts/cell-reports-medicine_october-21-2025-volume-6-issue-10-activity-7386456980804014080-5Etj"],["Nature Medicine","2025.09","让机器人为人画像","以画像这一熟悉场景表达模型如何估计生物年龄。","A robot paints a portrait","The familiar act of painting a portrait conveys how a model estimates biological age.","https://www.nature.com/nm/volumes/31/issues/9"],["The Innovation Medicine","2025 · 3(3)","从统计迷宫走到临床需求","以迷宫与明亮开阔的场景对照，借空间变化表达研究方向的转变。","From a data maze to clinical needs","A maze and an open, sunlit landscape offer a visual contrast between two research priorities.","https://www.the-innovation.org/the-innovation-medicine/cover/2025/3"],["Nature","2024.08","把空间组学变成轨道意象","在深色背景上用环形结构聚焦主题，呼应太空健康研究的观测尺度。","Space omics through an orbital motif","An orbital form on a dark ground gives space health research a concentrated focal point.","https://www.nature.com/nature/volumes/632/issues/8027"],["Science","2024.07","用城市天际线表现空气污染","低能见度与突出的建筑轮廓让读者先看到暴露场景，再进入专题。","Air pollution through a city skyline","Haze and a prominent building silhouette establish the exposure setting before the issue is opened.","https://www.sciencemagazinedigital.org/sciencemagazine/26_july_2024/MobilePagedReplica.action"],["Cell","2020.11","用一张轨道夜景引出航天医学","以地面灯光和前景空间站建立尺度。期刊裁版与 NASA 原始照片可以对照。","An orbital night photograph introduces spaceflight medicine","City lights and spacecraft give the scene scale. Compare the issue’s portrait crop with the NASA original.","https://www.cell.com/cell/issue?pii=S0092-8674%2819%29X0025-2"]]''')
+    featured_figures = json.loads(r'''["10.1093/eurheartj/ehaf937","10.1093/eurheartj/ehaf947","10.1038/s41591-024-03483-9","10.1093/eurheartj/ehag066","10.1016/s0140-6736(25)01917-8","10.1093/eurheartj/ehag654","10.1016/j.cell.2024.12.002","10.1093/eurheartj/ehag487","10.1016/j.jacc.2025.07.058","https://www.bmj.com/content/368/bmj.m160#F2","10.1056/nejmsa2414435"]''')
+    featured_eid_covers = json.loads(r'''["https://wwwnc.cdc.gov/eid/article/31/5/ac-3105_article","https://wwwnc.cdc.gov/eid/article/30/14/ac-3014_article","https://wwwnc.cdc.gov/eid/article/29/2/ac-2902_article"]''')
+    cell_photo = json.loads(r'''["cover","Cell",2020,"航天医学专题的封面原作","期刊封面|航天医学|摄影|组学","Scott Kelly 的轨道夜景通过地面灯光和近处飞行器建立尺度。这里展示 NASA 原始照片，完整排版可从原刊查看。","https://www.cell.com/cell/issue?pii=S0092-8674%2819%29X0025-2","https://eol.jsc.nasa.gov/DatabaseImages/ESC/large/ISS044/ISS044-E-22682.JPG","Scott Kelly · Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center · ISS044-E-22682 · 封面原作","pd",{"issueDate":"2020-11-25","width":4928,"height":3280,"titleEn":"Original photograph used for the spaceflight medicine cover","noteEn":"City lights and spacecraft establish scale in Scott Kelly’s orbital photograph. This is the original NASA photograph. The issue page shows the final cover layout.","rightsSource":"https://eol.jsc.nasa.gov/faq/","artworkSource":"https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS044&roll=E&frame=22682"}]''')
+
+    def lang(text, code):
+        return f'<span data-editorial-lang="{code}">{escape(text)}</span>'
+
+    def selection_sections(code, heading_index, body_index):
+        sections = ''.join(
+            f'<section><h2>{escape(rule[heading_index])}</h2><p>{escape(rule[body_index])}</p></section>'
+            for rule in rules
+        )
+        return f'<div class="selection-sections" data-editorial-lang="{code}">{sections}</div>'
+
+    policy = re.search(r'<details class="scope" id="selection-policy">.*?</details>', document, re.S)
+    if policy is None:
+        raise ValueError('Selection criteria panel missing')
+    replace_once(
+        policy[0],
+        '<details class="scope" id="selection-policy">\n'
+        '    <summary><strong>' + lang('收录标准', 'zh') + lang('Selection criteria', 'en') + '</strong></summary>\n'
+        '    <div class="scope-body">' + selection_sections('zh', 0, 1) + selection_sections('en', 2, 3)
+        + '</div>\n  </details>',
+    )
+
+    cover_links = []
+    for journal, date, title, note, title_en, note_en, url in references:
+        cover_links.append(
+            '<li><span class="cover-issue">' + escape(journal + ' · ' + date) + '</span>'
+            f'<a href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">'
+            + lang(title, 'zh') + lang(title_en, 'en') + '</a>'
+            + '<p>' + lang(note, 'zh') + lang(note_en, 'en') + '</p></li>'
+        )
+    cover_summary = lang('原刊封面精选 · Cell、Nature、Science 等', 'zh') + lang(
+        'Selected covers from Cell, Nature, Science, and others', 'en'
+    )
+    cover_intro = lang('打开出版社的期次或封面介绍，查看完整封面。', 'zh') + lang(
+        'Open the publisher’s issue page or cover feature to see the full cover.', 'en'
+    )
+    status = '  <p id="status" role="status"></p>'
+    replace_once(
+        status,
+        '  <details class="scope" id="cover-sources" hidden>\n'
+        '    <summary><strong>' + cover_summary + '</strong></summary>\n'
+        '    <div class="scope-body"><p>' + cover_intro + '</p><ul class="cover-links">' + ''.join(cover_links)
+        + '</ul></div>\n  </details>\n' + status,
+    )
+    replace_once('</style>', """
+  #cover-sources[hidden] {display:none}
+  .cover-links {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr)); gap:14px 22px; list-style:none; padding:0}
+  .cover-links li {min-width:0}
+  .cover-links a {display:block; font-weight:650}
+  .cover-links p {margin:3px 0 0; color:var(--muted)}
+  .cover-issue {display:block; color:var(--muted); font-size:.85rem}
+</style>""")
+
+    catalogue = json_section(document, 'catalog')
+    if not any(row[0] == 'cover' and row[6] == cell_photo[6] for row in catalogue):
+        IMAGE_HOSTS.add('eol.jsc.nasa.gov')
+        archived = archive_image(cell_photo, root)
+        if archived is cell_photo or (archived[10]['width'], archived[10]['height']) != (4928, 3280):
+            raise ValueError('The verified NASA cover photograph could not be archived')
+        document = set_section(document, 'catalog', catalogue + [archived])
+
+    old_items = "  const items = JSON.parse(document.querySelector('#catalog').textContent);"
+    replace_once(
+        old_items,
+        "  const featuredEidCovers = new Set(" + json.dumps(featured_eid_covers, ensure_ascii=False) + ");\n"
+        "  const items = JSON.parse(document.querySelector('#catalog').textContent).filter(item =>\n"
+        "    item[0] !== 'cover' || (item[7] && (item[1] !== 'Emerging Infectious Diseases' || featuredEidCovers.has(item[6]))));",
+    )
+    replace_once(
+        '<select id="publication-sort" aria-label="按发表时间排序" aria-controls="gallery">',
+        '<select id="publication-sort" aria-label="排序图集" aria-controls="gallery">\n'
+        '        <option value="featured">精选优先</option>',
+    )
+    date_index = "  const publicationDates = new Map(items.map(item => [item, GallerySearch.publicationDate(item)]));"
+    replace_once(
+        date_index,
+        date_index + "\n  const featuredRanks = new Map("
+        + json.dumps(featured_figures, ensure_ascii=False) + ".map((key, index) => [key, index]));\n"
+        "  const featuredRank = item => featuredRanks.get(item[10]?.doi ?? item[6]) ?? featuredRanks.size;",
+    )
+    replace_once(
+        "    results.sort((a,b) => direction * publicationDates.get(a).localeCompare(publicationDates.get(b)));",
+        """    results.sort((a,b) => {
+      const priority = sort.value === 'featured' ? featuredRank(a) - featuredRank(b) : 0;
+      return priority || direction * publicationDates.get(a).localeCompare(publicationDates.get(b));
+    });
+    document.querySelector('#cover-sources').hidden = category !== 'cover';""",
+    )
+    replace_once(
+        'src="assets/gallery-search.js?v=publication-sort"',
+        'src="assets/gallery-search.js?v=editorial-picks"',
+    )
+    search_path = root / 'assets' / 'gallery-search.js'
+    search = search_path.read_text(encoding='utf-8')
+    date_sort_label = "    ['按发表时间排序', 'Sort by publication date'],"
+    if search.count(date_sort_label) != 1:
+        raise ValueError('Publication sorting translation missing')
+    search_path.write_text(search.replace(
+        date_sort_label,
+        "    ['排序图集', 'Sort the gallery'],\n    ['精选优先', 'Featured first'],",
+        1,
+    ), encoding='utf-8')
+
+
+update_editorial_presentation()
+
+
 page.write_text(document, encoding='utf-8')
