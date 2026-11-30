@@ -4,7 +4,8 @@
   if (!title || document.querySelector('#gallery-language')) return;
 
   const exact = new Map([
-    ['按发表时间排序', 'Sort by publication date'],
+    ['排序图集', 'Sort the gallery'],
+    ['精选优先', 'Featured first'],
     ['发表时间 · 从新到旧', 'Publication date · Newest first'],
     ['发表时间 · 从旧到新', 'Publication date · Oldest first'],
     ['医学期刊图集', 'Medical Figure Gallery'],
