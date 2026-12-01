@@ -1,15 +1,43 @@
 """Publish individually reviewed figures from the gallery archives."""
 from datetime import date
+from hashlib import sha256
 import json
 from pathlib import Path
+import subprocess
+from urllib.parse import urlsplit
 
-from preview_gallery import archive_image
-from scan_gallery import json_section, set_section
+from preview_gallery import MAX_BYTES, archive_image
+from scan_gallery import image_size, json_section, request, set_section
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / 'data/reviews/2025-figures.json'
 ARCHIVE_MANIFEST = ROOT / 'data/reviews/2023-2024-priority-figures.json'
 CATALOGUE = ROOT / 'index.html'
+
+
+def archive_pdf_cover(row, root):
+    source = row[7]
+    url = urlsplit(source)
+    if row[0] != 'cover' or row[9] != 'by' or url.hostname != 'pmc-oa-opendata.s3.amazonaws.com' or not url.path.endswith('.pdf'):
+        raise ValueError(f'Invalid open-license cover PDF: {source}')
+
+    pdf = request(source, limit=MAX_BYTES + 1)
+    if not pdf.startswith(b'%PDF-') or len(pdf) > MAX_BYTES:
+        raise ValueError(f'Unavailable original cover PDF: {source}')
+    rendered = subprocess.run(
+        ['pdftoppm', '-f', '1', '-l', '1', '-r', '215', '-png', '-singlefile', '-'],
+        input=pdf, stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=True, timeout=30,
+    ).stdout
+    metadata = dict(row[10])
+    if len(rendered) > MAX_BYTES or image_size(rendered) != (metadata['width'], metadata['height']):
+        raise ValueError(f'Unexpected cover rendering dimensions: {source}')
+    path = Path('assets/reference') / (sha256(rendered).hexdigest()[:24] + '.png')
+    (root / path).write_bytes(rendered)
+    metadata['sourcePdf'] = source
+    archived = list(row)
+    archived[7] = path.as_posix()
+    archived[10] = metadata
+    return archived
 
 
 def publish(document, review, root, *, years=(2025,)):
@@ -45,7 +73,7 @@ def publish(document, review, root, *, years=(2025,)):
             raise ValueError(f'Invalid reviewed entry: {source}')
         if source in known or identity in known:
             continue
-        result = archive_image(row, root)
+        result = archive_pdf_cover(row, root) if meta.get('pdfCover') else archive_image(row, root)
         if result is row or (result[10]['width'], result[10]['height']) != (meta['width'], meta['height']):
             raise ValueError(f'Missing or changed publisher original: {source}')
         known.update((source, identity))
