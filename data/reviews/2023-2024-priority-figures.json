@@ -1200,6 +1200,1014 @@
         "noteEn": "Black ink on paper puts silhouettes and anatomical details on a single plate.",
         "rightsSource": "https://wwwnc.cdc.gov/eid/article/29/1/ac-2901_article"
       }
+    ],
+    [
+      "abstract",
+      "Cell Reports Medicine",
+      2023,
+      "两个生物样本库如何定位罕见缺失",
+      [
+        "UK Biobank",
+        "Estonian Biobank",
+        "组学",
+        "遗传流行病学"
+      ],
+      "左侧用三个阶段指引阅读，先对照临床与人群队列，再看匹配分析，最后并列三种遗传证据。",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10439272/#abs0015",
+      "https://ars.els-cdn.com/content/image/1-s2.0-S2666379123003087-fx1_lrg.jpg",
+      "Hanssen 等 · Graphical Abstract",
+      "by",
+      {
+        "doi": "10.1016/j.xcrm.2023.101155",
+        "published": "2023-08-15",
+        "datePrecision": "day",
+        "width": 996,
+        "height": 996,
+        "titleEn": "Chromosomal deletions on 16p11.2 encompassing SH2B1 are associated with accelerated metabolic disease",
+        "noteEn": "Three labelled stages connect clinical and population cohorts, matched phenotyping, and three types of genetic evidence.",
+        "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10439272/"
+      }
+    ],
+    [
+      "abstract",
+      "Cell Reports Medicine",
+      2023,
+      "整合多组学筛选血脂相关靶点",
+      [
+        "组学",
+        "血脂",
+        "孟德尔随机化",
+        "研究设计"
+      ],
+      "用五个编号区块把脂质表型、组织组学、基因优先级和验证串起来，每步保留相应的证据图。",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10518515/#abs0015",
+      "https://ars.els-cdn.com/content/image/1-s2.0-S2666379123002409-fx1_lrg.jpg",
+      "Kim 等 · Graphical Abstract",
+      "by-nc-nd",
+      {
+        "doi": "10.1016/j.xcrm.2023.101112",
+        "published": "2023-08-14",
+        "datePrecision": "day",
+        "width": 996,
+        "height": 996,
+        "titleEn": "Prioritization of therapeutic targets for dyslipidemia using integrative multi-omics and multi-trait analysis",
+        "noteEn": "Five numbered blocks connect lipid phenotypes, tissue omics, target prioritisation, and validation with a small evidence plot at each step.",
+        "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10518515/"
+      }
+    ],
+    [
+      "abstract",
+      "Cell Reports Medicine",
+      2023,
+      "血清蛋白组预测代谢综合征",
+      [
+        "GNHS",
+        "蛋白组",
+        "队列研究",
+        "代谢"
+      ],
+      "从队列随访读到样本和蛋白测量，右侧用单独的色块呈现建模变量和验证曲线。",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10518601/#abs0015",
+      "https://ars.els-cdn.com/content/image/1-s2.0-S2666379123003257-fx1_lrg.jpg",
+      "Cai 等 · Graphical Abstract",
+      "by-nc-nd",
+      {
+        "doi": "10.1016/j.xcrm.2023.101172",
+        "published": "2023-08-30",
+        "datePrecision": "day",
+        "width": 996,
+        "height": 996,
+        "titleEn": "Population serum proteomics uncovers a prognostic protein classifier for metabolic syndrome",
+        "noteEn": "The left follows the cohort and serum samples. Separate panels on the right show model inputs and validation curves.",
+        "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10518601/"
+      }
+    ],
+    [
+      "abstract",
+      "Cell Reports Medicine",
+      2023,
+      "血液多组学如何拼合癌症检出信息",
+      [
+        "组学",
+        "癌症",
+        "检测",
+        "研究设计"
+      ],
+      "把病例与对照、核酸类型、单组学与联合检出分成三层，让读者顺着同一张图读到候选标志物。",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10694666/#abs0015",
+      "https://ars.els-cdn.com/content/image/1-s2.0-S2666379123004755-fx1_lrg.jpg",
+      "Tao 等 · Graphical Abstract",
+      "by-nc-nd",
+      {
+        "doi": "10.1016/j.xcrm.2023.101281",
+        "published": "2023-11-21",
+        "datePrecision": "day",
+        "width": 996,
+        "height": 996,
+        "titleEn": "Cell-free multi-omics analysis reveals potential biomarkers in gastrointestinal cancer patients’ blood",
+        "noteEn": "Three tiers connect case and control groups, nucleic-acid assays, and single versus integrated detection.",
+        "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10694666/"
+      }
+    ],
+    [
+      "abstract",
+      "Cell Reports Medicine",
+      2023,
+      "儿童青少年慢性病负担的三种分法",
+      [
+        "儿童健康",
+        "GBD",
+        "疾病负担",
+        "公共卫生"
+      ],
+      "把人群规模、主要疾病负担和可干预风险放在不同大小的区块，图标辅助对应文字。",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10772456/#abs0015",
+      "https://ars.els-cdn.com/content/image/1-s2.0-S2666379123005487-fx1_lrg.jpg",
+      "Zhang 等 · Graphical Abstract",
+      "by-nc-nd",
+      {
+        "doi": "10.1016/j.xcrm.2023.101331",
+        "published": "2023-12-19",
+        "datePrecision": "day",
+        "width": 996,
+        "height": 996,
+        "titleEn": "Burden of noncommunicable diseases among children and adolescents aged 10–24 years in China, 1990–2019: A population-based study",
+        "noteEn": "Unequal panels separate population size, leading disease burdens, and modifiable risks, with icons paired to each claim.",
+        "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10772456/"
+      }
+    ],
+    [
+      "abstract",
+      "Cell Reports Medicine",
+      2024,
+      "真实世界肿瘤用药的四层分析",
+      [
+        "真实世界数据",
+        "癌症",
+        "研究设计",
+        "模型"
+      ],
+      "四条横带分别讲规则判定、不同就诊机构的用药、预测任务和生存比较，视觉层级很清楚。",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10983036/#abs0015",
+      "https://ars.els-cdn.com/content/image/1-s2.0-S2666379124000673-fx1_lrg.jpg",
+      "Liu 等 · Graphical Abstract",
+      "by-nc-nd",
+      {
+        "doi": "10.1016/j.xcrm.2024.101444",
+        "published": "2024-02-29",
+        "datePrecision": "day",
+        "width": 996,
+        "height": 996,
+        "titleEn": "Systematic analysis of off-label and off-guideline cancer therapy usage in a real-world cohort of 165,912 US patients",
+        "noteEn": "Four horizontal bands separate treatment rules, practice settings, prediction, and survival comparisons.",
+        "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10983036/"
+      }
+    ],
+    [
+      "abstract",
+      "Cell Reports Medicine",
+      2024,
+      "微塑料与慢性病的 One Health 研究框架",
+      [
+        "环境健康",
+        "暴露组",
+        "公共卫生",
+        "概念框架"
+      ],
+      "以人体为视觉中心，左边聚合暴露来源与检测，右边对应健康研究和剂量反应问题。",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11228470/#abs0015",
+      "https://ars.els-cdn.com/content/image/1-s2.0-S2666379124002738-fx1_lrg.jpg",
+      "Krause 等 · Graphical Abstract",
+      "by",
+      {
+        "doi": "10.1016/j.xcrm.2024.101581",
+        "published": "2024-05-22",
+        "datePrecision": "day",
+        "width": 996,
+        "height": 996,
+        "titleEn": "The potential of micro- and nanoplastics to exacerbate the health impacts and global burden of non-communicable diseases",
+        "noteEn": "A human figure anchors exposure and measurement questions on the left and health and dose–response questions on the right.",
+        "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11228470/"
+      }
+    ],
+    [
+      "abstract",
+      "JACC: CardioOncology",
+      2023,
+      "儿童癌症成年幸存者的风险差异",
+      [
+        "CCSS",
+        "NHANES",
+        "心血管",
+        "癌症",
+        "健康不平等"
+      ],
+      "用红蓝人群表示两个比较来源，在同一张图追踪心血管风险因素、既往治疗和临床含义。",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443116/#abs0015",
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC10443116.1/fx1.jpg",
+      "Noyd 等 · Central Illustration",
+      "by-nc-nd",
+      {
+        "doi": "10.1016/j.jaccao.2023.01.011",
+        "published": "2023-04-11",
+        "datePrecision": "day",
+        "width": 764,
+        "height": 718,
+        "titleEn": "Cardiovascular Risk Factor Disparities in Adult Survivors of Childhood Cancer Compared With the General Population",
+        "noteEn": "Two cohort silhouettes distinguish the comparison populations, while arrows connect risk factors, previous treatment, and clinical implications.",
+        "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443116/"
+      }
+    ],
+    [
+      "abstract",
+      "JACC: CardioOncology",
+      2023,
+      "癌症患者死亡差异的分层摘要",
+      [
+        "SEER",
+        "癌症",
+        "心血管",
+        "健康不平等"
+      ],
+      "用两列并置全因和心血管死亡，再把同一组族裔颜色贯穿下方的分层累积发生曲线。",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9982284/#abs0015",
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC9982284.1/fx1.jpg",
+      "Zhu 等 · Central Illustration",
+      "by-nc-nd",
+      {
+        "doi": "10.1016/j.jaccao.2022.10.013",
+        "published": "2023-02-21",
+        "datePrecision": "day",
+        "width": 765,
+        "height": 986,
+        "titleEn": "Racial and Ethnic Disparities in All-Cause and Cardiovascular Mortality Among Cancer Patients in the U.S.",
+        "noteEn": "Two columns distinguish all-cause and cardiovascular mortality, and shared colours connect the subgroup curves below.",
+        "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9982284/"
+      }
+    ],
+    [
+      "abstract",
+      "European Heart Journal",
+      2023,
+      "冠心病复发的多类风险因子",
+      [
+        "UK Biobank",
+        "心血管",
+        "风险预测",
+        "多基因评分"
+      ],
+      "左侧用一列交代队列，右侧以颜色区分因素类别，在同一行对照区分度和解释风险比例。",
+      "https://doi.org/10.1093/eurheartj/ehad380",
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC10516626.1/ehad380_ga1.jpg",
+      "Cho 等 · Graphical Abstract",
+      "by-nc",
+      {
+        "doi": "10.1093/eurheartj/ehad380",
+        "published": "2023-06-23",
+        "datePrecision": "day",
+        "width": 762,
+        "height": 713,
+        "titleEn": "Genetic, sociodemographic, lifestyle, and clinical risk factors of recurrent coronary artery disease events: a population-based cohort study",
+        "noteEn": "A cohort column sits beside colour-coded risk factors, with discrimination and explained risk aligned on each row.",
+        "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10516626/"
+      }
+    ],
+    [
+      "abstract",
+      "Med",
+      2024,
+      "狼疮临床静止期的分群与随访",
+      [
+        "CSTAR",
+        "队列研究",
+        "临床分型",
+        "热图"
+      ],
+      "上半部画出病程和几种走向，下半部把分型热图与对应的随访曲线并置。",
+      "https://doi.org/10.1016/j.medj.2024.06.005",
+      "https://ars.els-cdn.com/content/image/1-s2.0-S2666634024002514-fx1_lrg.jpg",
+      "Ding 等 · Graphical Abstract",
+      "by-nc-nd",
+      {
+        "doi": "10.1016/j.medj.2024.06.005",
+        "published": "2024-07-10",
+        "datePrecision": "day",
+        "width": 996,
+        "height": 996,
+        "titleEn": "Phenotypic subgroup in serologically active clinically quiescent systemic lupus erythematosus: A cluster analysis based on CSTAR cohort",
+        "noteEn": "The upper panel sketches disease trajectories. The lower panel aligns cluster profiles with follow-up curves.",
+        "rightsSource": "https://pubmed.ncbi.nlm.nih.gov/38991598/"
+      }
+    ],
+    [
+      "abstract",
+      "Med",
+      2024,
+      "健康生活方式的代谢特征与寿命",
+      [
+        "NHS",
+        "HPFS",
+        "队列研究",
+        "代谢组",
+        "长寿"
+      ],
+      "左侧用分段色条区分研究背景、横断面筛选和前瞻分析，底部留一整行说明外部复现。",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10940196/#ABS2",
+      "https://ars.els-cdn.com/content/image/1-s2.0-S2666634024000400-fx1_lrg.jpg",
+      "Wang 等 · Graphical Abstract",
+      "by",
+      {
+        "doi": "10.1016/j.medj.2024.01.010",
+        "published": "2024-02-15",
+        "datePrecision": "day",
+        "width": 996,
+        "height": 996,
+        "titleEn": "Plasma metabolites of a healthy lifestyle in relation to mortality and longevity: four prospective US cohort studies",
+        "noteEn": "A vertical colour key separates the setting, cross-sectional analyses, and prospective analyses, with replication in a dedicated footer.",
+        "rightsSource": "https://api.crossref.org/works/10.1016/j.medj.2024.01.010"
+      }
+    ],
+    [
+      "abstract",
+      "The Innovation Medicine",
+      2023,
+      "颗粒物化学暴露组与心率",
+      [
+        "暴露组",
+        "空气污染",
+        "心血管",
+        "环境健康"
+      ],
+      "用环境插画连接人群与污染来源，中央突出结局，左右分别安排估计值和关键化学组分。",
+      "https://doi.org/10.59717/j.xinn-med.2023.100042",
+      "https://data.the-innovation.org/innovation-data/medicine/2023/3/PIC/XINNMEDICINE-2023-0046-Abstract.jpg",
+      "Sun 等 · Graphical Abstract",
+      "by",
+      {
+        "doi": "10.59717/j.xinn-med.2023.100042",
+        "published": "2023-12-04",
+        "datePrecision": "day",
+        "width": 3379,
+        "height": 2091,
+        "titleEn": "Exposure to airborne PM2.5 chemical exposome increases heart rate of middle- and old-aged populations",
+        "noteEn": "An environmental scene connects population and sources, with heart rate at the centre and effect estimates and chemicals on either side.",
+        "rightsSource": "https://www.the-innovation.org/article/doi/10.59717/j.xinn-med.2023.100042"
+      }
+    ],
+    [
+      "abstract",
+      "The Innovation Medicine",
+      2023,
+      "饮食炎症、脑结构与认知",
+      [
+        "UK Biobank",
+        "营养",
+        "脑影像",
+        "中介分析"
+      ],
+      "以脑结构为中间节点，把饮食评分、影像指标和认知结局排在不同位置，并在箭头旁直接标注中介比例。",
+      "https://doi.org/10.59717/j.xinn-med.2023.100036",
+      "https://data.the-innovation.org/innovation-data/medicine/2023/3/PIC/XINNMEDICINE-2023-0073-Abstract.jpg",
+      "Zheng 等 · Graphical Abstract",
+      "by",
+      {
+        "doi": "10.59717/j.xinn-med.2023.100036",
+        "published": "2023-11-22",
+        "datePrecision": "day",
+        "width": 3754,
+        "height": 2323,
+        "titleEn": "The associations of energy adjusted dietary inflammatory index with brain structure and cognitive function",
+        "noteEn": "A brain illustration links dietary scores, imaging markers, and cognitive outcomes, with mediation estimates printed alongside the arrows.",
+        "rightsSource": "https://www.the-innovation.org/article/doi/10.59717/j.xinn-med.2023.100036"
+      }
+    ],
+    [
+      "abstract",
+      "The Innovation Medicine",
+      2024,
+      "空气颗粒物组分的心血管主题插画",
+      [
+        "暴露组",
+        "空气污染",
+        "心血管",
+        "环境健康"
+      ],
+      "用城市背景区分交通与工业场景，以一条弧线排列化学组分，把心脏和脑结局集中到前景。",
+      "https://doi.org/10.59717/j.xinn-med.2024.100077",
+      "https://data.the-innovation.org/innovation-data/medicine/2024/3/PIC/XINNMEDICINE-2023-0103-Abstract.jpg",
+      "Cai 等 · Graphical Abstract",
+      "by",
+      {
+        "doi": "10.59717/j.xinn-med.2024.100077",
+        "published": "2024-06-25",
+        "datePrecision": "day",
+        "width": 4505,
+        "height": 2976,
+        "titleEn": "Long term exposure to PM2.5 chemical components associated with prevalence of cardiovascular diseases in China",
+        "noteEn": "A city backdrop gives the exposure context while a curved sequence of components leads the eye to cardiovascular and cerebrovascular outcomes.",
+        "rightsSource": "https://www.the-innovation.org/article/doi/10.59717/j.xinn-med.2024.100077"
+      }
+    ],
+    [
+      "figures",
+      "The Lancet Public Health",
+      2023,
+      "三种慢病的诊断顺序如何汇合",
+      [
+        "SAIL",
+        "多病共存",
+        "桑基图",
+        "生命历程"
+      ],
+      "用流带宽度呈现不同诊断顺序的人数，把起始病、共病与死亡放在同一条阅读路径上。",
+      "https://doi.org/10.1016/s2468-2667(23)00098-1",
+      "https://ars.els-cdn.com/content/image/1-s2.0-S2468266723000981-gr1_lrg.jpg",
+      "Owen 等 · Figure 1",
+      "by",
+      {
+        "doi": "10.1016/s2468-2667(23)00098-1",
+        "published": "2023-07-01",
+        "datePrecision": "month",
+        "width": 4150,
+        "height": 3931,
+        "titleEn": "Effect on life expectancy of temporal sequence in a multimorbidity cluster of psychosis, diabetes, and congestive heart failure",
+        "noteEn": "Ribbon width encodes the size of each diagnostic trajectory, with initial disease, multimorbidity, and death on a single reading path.",
+        "rightsSource": "https://www.thelancet.com/article/S2468266723000981/pdf"
+      }
+    ],
+    [
+      "figures",
+      "The Lancet Public Health",
+      2024,
+      "疾病谱中的教育和收入差异",
+      [
+        "丹麦登记数据",
+        "健康不平等",
+        "公共卫生",
+        "森林图"
+      ],
+      "用共用的疾病行对齐教育和收入两列，颜色表示比较层级，圆点大小补充病例占比。",
+      "https://doi.org/10.1016/s2468-2667(24)00128-2",
+      "https://ars.els-cdn.com/content/image/1-s2.0-S2468266724001282-gr3_lrg.jpg",
+      "Pallesen 等 · Figure 3",
+      "by-nc",
+      {
+        "doi": "10.1016/s2468-2667(24)00128-2",
+        "published": "2024-10-05",
+        "datePrecision": "day",
+        "width": 4169,
+        "height": 3279,
+        "titleEn": "Educational and income inequalities across diseases in Denmark",
+        "noteEn": "Shared disease rows align education and income comparisons. Colour distinguishes contrasts and marker size adds the share of cases.",
+        "rightsSource": "https://pubmed.ncbi.nlm.nih.gov/39374604/"
+      }
+    ],
+    [
+      "figures",
+      "The Lancet Planetary Health",
+      2024,
+      "欧洲城市形态的多尺度对照",
+      [
+        "城市健康",
+        "地图",
+        "环境暴露",
+        "公共卫生"
+      ],
+      "每种城市形态一行，组合径向构成图、城市地图与局部图，让统计分类和实际街区相互对应。",
+      "https://doi.org/10.1016/s2542-5196(24)00120-7",
+      "https://ars.els-cdn.com/content/image/1-s2.0-S2542519624001207-gr2_lrg.jpg",
+      "Iungman 等 · Figure 2",
+      "by-nc-nd",
+      {
+        "doi": "10.1016/s2542-5196(24)00120-7",
+        "published": "2024-07-01",
+        "datePrecision": "month",
+        "width": 5046,
+        "height": 5872,
+        "titleEn": "The impact of urban configuration types on urban heat islands, air pollution, CO₂ emissions, and mortality in Europe",
+        "noteEn": "Each urban type has a row of radial composition, city map, and local detail, making the statistical groups tangible.",
+        "rightsSource": "https://pubmed.ncbi.nlm.nih.gov/38969476/"
+      }
+    ],
+    [
+      "figures",
+      "The Lancet Public Health",
+      2024,
+      "中国气候健康监测的指标时间表",
+      [
+        "气候变化",
+        "环境健康",
+        "热图",
+        "公共卫生"
+      ],
+      "用对齐年份的两块热图区分影响与应对，色阶突出变化，格内保留原始指标值。",
+      "https://doi.org/10.1016/s2468-2667(24)00241-x",
+      "https://ars.els-cdn.com/content/image/1-s2.0-S246826672400241X-gr3_lrg.jpg",
+      "Cai 等 · Figure 3",
+      "by",
+      {
+        "doi": "10.1016/s2468-2667(24)00241-x",
+        "published": "2024-11-04",
+        "datePrecision": "day",
+        "width": 5047,
+        "height": 4358,
+        "titleEn": "The 2024 China report of the Lancet Countdown on health and climate change",
+        "noteEn": "Two heatmaps align impact and response indicators by year, retaining numerical values inside the cells.",
+        "rightsSource": "https://www.thelancet.com/article/S246826672400241X/pdf"
+      }
+    ],
+    [
+      "figures",
+      "Nature Communications",
+      2023,
+      "跨队列代谢组与死亡及长寿设计",
+      [
+        "NHS",
+        "HPFS",
+        "PREDIMED",
+        "组学",
+        "队列研究"
+      ],
+      "上排并列发现队列、外部复现与长寿分析，下排按三种统计任务展示各自读图方法。",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505179/#Fig1",
+      "https://media.springernature.com/original/springer-static/image/art%3A10.1038%2Fs41467-023-41515-z/MediaObjects/41467_2023_41515_Fig1_HTML.png",
+      "Wang 等 · Figure 1",
+      "by",
+      {
+        "doi": "10.1038/s41467-023-41515-z",
+        "published": "2023-09-16",
+        "datePrecision": "day",
+        "width": 2004,
+        "height": 1403,
+        "titleEn": "Plasma metabolomic profiles associated with mortality and longevity in a prospective analysis of 13,512 individuals",
+        "noteEn": "The upper row contrasts discovery, replication, and longevity analysis. The lower row maps three statistical tasks to their own visual summaries.",
+        "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505179/"
+      }
+    ],
+    [
+      "figures",
+      "Nature Aging",
+      2023,
+      "用遗传相关结构构建多变量衰老表型",
+      [
+        "组学",
+        "衰老",
+        "GWAS",
+        "结构方程模型"
+      ],
+      "按相关矩阵、潜在因子模型和全基因组信号的顺序排图，让读者先理解表型是怎样构成的。",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10432278/#Fig2",
+      "https://media.springernature.com/original/springer-static/image/art%3A10.1038%2Fs43587-023-00455-5/MediaObjects/43587_2023_455_Fig2_HTML.png",
+      "Rosoff 等 · Figure 2",
+      "by",
+      {
+        "doi": "10.1038/s43587-023-00455-5",
+        "published": "2023-08-07",
+        "datePrecision": "day",
+        "width": 1690,
+        "height": 1876,
+        "titleEn": "Multivariate genome-wide analysis of aging-related traits identifies novel loci and new drug targets for healthy aging",
+        "noteEn": "The correlation matrix, latent factor model, and genome-wide results are ordered so the phenotype construction is clear before the associations.",
+        "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10432278/"
+      }
+    ],
+    [
+      "figures",
+      "Nature Communications",
+      2024,
+      "多域环境暴露怎样对齐衰老指标",
+      [
+        "UK Biobank",
+        "暴露组",
+        "衰老",
+        "研究设计"
+      ],
+      "左边对齐暴露和结局域，右边用分岔把单独效应、联合模式和地理分布接起来。",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11164970/#Fig1",
+      "https://media.springernature.com/original/springer-static/image/art%3A10.1038%2Fs41467-024-49283-0/MediaObjects/41467_2024_49283_Fig1_HTML.png",
+      "Pu 等 · Figure 1",
+      "by",
+      {
+        "doi": "10.1038/s41467-024-49283-0",
+        "published": "2024-06-10",
+        "datePrecision": "day",
+        "width": 2050,
+        "height": 1136,
+        "titleEn": "Heterogeneous associations of multiplexed environmental factors and multidimensional aging metrics",
+        "noteEn": "The left aligns exposure and ageing domains. A branching diagram on the right connects individual effects, joint patterns, and geography.",
+        "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11164970/"
+      }
+    ],
+    [
+      "figures",
+      "Nature Communications",
+      2024,
+      "大样本代谢组衰老研究的四段流程",
+      [
+        "UK Biobank",
+        "代谢组",
+        "衰老",
+        "研究设计"
+      ],
+      "四个横向区块分别讲筛选、疾病关联、评分应用和纵向变化，重复图标帮助追踪同一类输入。",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11402978/#Fig1",
+      "https://media.springernature.com/original/springer-static/image/art%3A10.1038%2Fs41467-024-52310-9/MediaObjects/41467_2024_52310_Fig1_HTML.png",
+      "Zhang 等 · Figure 1",
+      "by-nc-nd",
+      {
+        "doi": "10.1038/s41467-024-52310-9",
+        "published": "2024-09-15",
+        "datePrecision": "day",
+        "width": 2004,
+        "height": 2172,
+        "titleEn": "A metabolomic profile of biological aging in 250,341 individuals from the UK Biobank",
+        "noteEn": "Four horizontal sections cover selection, disease links, score applications, and longitudinal change, with repeated symbols tracking the same inputs.",
+        "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11402978/"
+      }
+    ],
+    [
+      "figures",
+      "Nature Communications",
+      2024,
+      "拆开变暖与人口结构变化的贡献",
+      [
+        "老龄化",
+        "温度",
+        "疾病负担",
+        "环境健康"
+      ],
+      "左右分别呈现冷与热，三列固定对应不同升温情景，用深浅色把人口和气候贡献放在同一坐标。",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10899213/#Fig5",
+      "https://media.springernature.com/original/springer-static/image/art%3A10.1038%2Fs41467-024-45901-z/MediaObjects/41467_2024_45901_Fig5_HTML.png",
+      "Chen 等 · Figure 5",
+      "by",
+      {
+        "doi": "10.1038/s41467-024-45901-z",
+        "published": "2024-02-27",
+        "datePrecision": "day",
+        "width": 2050,
+        "height": 1246,
+        "titleEn": "Impact of population aging on future temperature-related mortality at different global warming levels",
+        "noteEn": "Cold and heat occupy opposite panels. Three shared warming scenarios and two shades separate demographic and climate contributions.",
+        "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10899213/"
+      }
+    ],
+    [
+      "cover",
+      "Aging Cell",
+      2024,
+      "用局部放大表现大脑皮层微结构",
+      [
+        "老龄化",
+        "期刊封面",
+        "脑影像"
+      ],
+      "黑底上用暖色脑表面与圆形局部图形成反差，细长连接线建立同一结构在两种尺度上的对应。",
+      "https://doi.org/10.1111/acel.14417",
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC11561703.1/PMC11561703.1.pdf",
+      "Lee 等 · Wiley / Anatomical Society · 由原刊封面 PDF 按版面渲染",
+      "by",
+      {
+        "doi": "10.1111/acel.14417",
+        "published": "2024-11-14",
+        "issueDate": "2024-11-01",
+        "datePrecision": "month",
+        "width": 1778,
+        "height": 2337,
+        "titleEn": "Aging Cell cover on cortical microstructure across the lifespan",
+        "noteEn": "Warm cortical surfaces on black are linked to circular insets to show the same structures at two scales.",
+        "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11561703/",
+        "pdfCover": true
+      }
+    ],
+    [
+      "cover",
+      "Aging Cell",
+      2024,
+      "从血管到细胞膜的封面分镜",
+      [
+        "老龄化",
+        "期刊封面",
+        "血管"
+      ],
+      "把血管放在画面左下角，用由近到远的构图把注意力导向细胞膜上的机械感受通道。",
+      "https://doi.org/10.1111/acel.14116",
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC10861188.1/PMC10861188.1.pdf",
+      "Luu 等 · Wiley / Anatomical Society · 由原刊封面 PDF 按版面渲染",
+      "by",
+      {
+        "doi": "10.1111/acel.14116",
+        "published": "2024-02-12",
+        "issueDate": "2024-02-01",
+        "datePrecision": "month",
+        "width": 1778,
+        "height": 2337,
+        "titleEn": "Aging Cell cover on vascular mechanosensation",
+        "noteEn": "A vessel in the lower left sets the anatomical scale before the composition moves closer to a mechanosensory channel.",
+        "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861188/",
+        "pdfCover": true
+      }
     ]
+  ],
+  "reviewBatches": [
+    {
+      "date": "2026-12-01",
+      "scope": "Priority flagship subspecialty and public-health publications from 2023–2024; Crossref, PMC Open Access JATS, selected publisher article and issue pages.",
+      "shortlist": [
+        {
+          "doi": "10.1016/j.xcrm.2023.101195",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1016/j.xcrm.2023.101331",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1016/j.xcrm.2023.101112",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1016/j.xcrm.2023.101254",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1016/j.xcrm.2023.101281",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1016/j.xcrm.2024.101444",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1016/j.xcrm.2023.101391",
+          "status": "not selected",
+          "note": "Follow-up correction carries the same title. Was not selected for this round"
+        },
+        {
+          "doi": "10.1016/j.xcrm.2024.101581",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1016/j.jaccao.2024.07.003",
+          "status": "not selected",
+          "note": "Corresponding-author portrait"
+        },
+        {
+          "doi": "10.1016/j.jaccao.2023.11.006",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1016/j.jaccao.2023.01.011",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1016/j.jaccao.2022.11.015",
+          "status": "not selected",
+          "note": "Specific licence version and IGO rider differ from the supported licence labels"
+        },
+        {
+          "doi": "10.1016/j.jaccao.2023.03.016",
+          "status": "not selected",
+          "note": "Editorial without a graphical abstract"
+        },
+        {
+          "doi": "10.1016/j.jaccao.2024.10.008",
+          "status": "not selected",
+          "note": "Corresponding-author portrait"
+        },
+        {
+          "doi": "10.1016/j.jaccao.2024.05.004",
+          "status": "not selected",
+          "note": "Corresponding-author portrait"
+        },
+        {
+          "doi": "10.1016/j.jaccao.2022.12.008",
+          "status": "not selected",
+          "note": "Corresponding-author portrait"
+        },
+        {
+          "doi": "10.1016/j.jaccao.2022.10.013",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1093/eurheartj/ehad380",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1016/j.medj.2024.06.005",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1016/j.medj.2024.01.010",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1016/j.medj.2024.05.007",
+          "status": "not selected",
+          "note": "Graphic has a separate BioRender credit"
+        },
+        {
+          "doi": "10.1016/j.medj.2023.08.005",
+          "status": "not selected",
+          "note": "The abstract adds little beyond a basic schematic and repeated examples"
+        },
+        {
+          "doi": "10.1016/s2542-5196(24)00120-7",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1016/s2542-5196(23)00133-x",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1016/s2542-5196(23)00166-3",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1016/s2542-5196(23)00004-9",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1016/s2542-5196(24)00175-x",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1016/s2542-5196(24)00143-8",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1016/s2542-5196(24)00045-7",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1016/s2542-5196(24)00212-2",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1016/s2468-2667(23)00145-7",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1016/s2468-2667(23)00098-1",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1016/s2468-2667(24)00028-8",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1016/s2468-2667(24)00128-2",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1016/s2468-2667(23)00029-4",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1016/s2468-2667(23)00057-9",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1016/s2468-2667(24)00241-x",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1016/s2214-109x(23)00217-6",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1016/s2214-109x(24)00264-x",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1016/s2214-109x(23)00408-4",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1016/s2214-109x(23)00152-3",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1016/s2214-109x(23)00220-6",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1038/s41591-023-02296-6",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1038/s43587-023-00455-5",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1038/s41467-023-41515-z",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1038/s41591-024-03186-1",
+          "status": "not selected",
+          "note": "Publisher marks its version as exclusive rights"
+        },
+        {
+          "doi": "10.1038/s41467-024-45901-z",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1038/s41467-024-51355-0",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1038/s41467-024-53649-9",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1038/s41467-024-49283-0",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1038/s41467-024-52310-9",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1289/ehp14291",
+          "status": "not selected",
+          "note": "Repeated standard forest-plot panels"
+        },
+        {
+          "doi": "10.1038/s41558-024-02156-2",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.59717/j.xinn-med.2023.100042",
+          "status": "selected"
+        },
+        {
+          "doi": "10.59717/j.xinn-med.2023.100036",
+          "status": "selected"
+        },
+        {
+          "doi": "10.59717/j.xinn-med.2024.100077",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1016/j.xcrm.2023.101155",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1016/j.xcrm.2023.101172",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1111/acel.14417",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1111/acel.14116",
+          "status": "selected"
+        },
+        {
+          "doi": "10.1111/acel.14454",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1111/acel.14347",
+          "status": "not selected"
+        },
+        {
+          "doi": "10.1111/acel.14378",
+          "status": "not selected"
+        }
+      ],
+      "coverIssues": {
+        "publisher": "PLOS Medicine",
+        "checked": [
+          "10.1371/image.pmed.v20.i01",
+          "10.1371/image.pmed.v20.i02",
+          "10.1371/image.pmed.v20.i03",
+          "10.1371/image.pmed.v20.i04",
+          "10.1371/image.pmed.v20.i05",
+          "10.1371/image.pmed.v20.i06",
+          "10.1371/image.pmed.v20.i07",
+          "10.1371/image.pmed.v20.i08",
+          "10.1371/image.pmed.v20.i09",
+          "10.1371/image.pmed.v20.i10",
+          "10.1371/image.pmed.v20.i11",
+          "10.1371/image.pmed.v20.i12",
+          "10.1371/image.pmed.v21.i01",
+          "10.1371/image.pmed.v21.i02",
+          "10.1371/image.pmed.v21.i03",
+          "10.1371/image.pmed.v21.i04",
+          "10.1371/image.pmed.v21.i05",
+          "10.1371/image.pmed.v21.i06",
+          "10.1371/image.pmed.v21.i07",
+          "10.1371/image.pmed.v21.i08",
+          "10.1371/image.pmed.v21.i09",
+          "10.1371/image.pmed.v21.i10",
+          "10.1371/image.pmed.v21.i11",
+          "10.1371/image.pmed.v21.i12"
+        ],
+        "note": "The issue images were screened for research or cover design value. The sampled issues primarily use general photography."
+      }
+    }
   ]
 }
