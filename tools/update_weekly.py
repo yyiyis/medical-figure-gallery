@@ -19,6 +19,29 @@ def doi(row):
     return row[10]['doi'].casefold()
 
 
+def mark_reviewed(document, queue, decisions):
+    by_doi = {doi(row): row for row in queue['items']}
+    published = {doi(row) for row in json_section(document, 'catalog') if len(row) > 10 and row[10].get('doi')}
+    previous = dict(queue.get('decisions', {}))
+    new_decisions = []
+    for raw_doi, result in decisions.items():
+        key = raw_doi.casefold()
+        status = result['decision']
+        if status not in {'published', 'not_selected', 'withheld'} or not result.get('reason'):
+            raise ValueError(f'Invalid weekly review decision for {key}')
+        if status == 'published' and key not in published:
+            raise ValueError(f'Weekly original has not been published: {key}')
+        if previous.get(key) == result:
+            continue
+        if key not in by_doi and key not in previous and key not in published:
+            raise ValueError(f'Weekly review references an unknown candidate: {key}')
+        previous[key] = result
+        new_decisions.append(result)
+    queue['decisions'] = previous
+    queue['items'] = [row for row in queue['items'] if doi(row) not in previous]
+    return new_decisions
+
+
 def save_original(row, report_size):
     row = list(row)
     metadata = dict(row[10])
@@ -53,13 +76,14 @@ def main():
     catalog = json_section(document, 'catalog')
     queue = json.loads(QUEUE.read_text(encoding='utf-8')) if QUEUE.exists() else {'items': []}
     published = {doi(row) for row in catalog if len(row) > 10 and row[10].get('doi')}
-    pending = {doi(row): row for row in queue['items'] if doi(row) not in published}
+    closed = published | set(queue.get('decisions', {}))
+    pending = {doi(row): row for row in queue['items'] if doi(row) not in closed}
     added = []
     if args.scan:
         report = json.loads(args.scan.read_text(encoding='utf-8'))
         if report['mode'] != 'weekly' or not any(not journal['errors'] for journal in report['results']):
             raise ValueError('A successful weekly scan is required')
-        pending.update({doi(row): row for row in report['items'] if doi(row) not in published})
+        pending.update({doi(row): row for row in report['items'] if doi(row) not in closed})
         queue['scan'] = {key: value for key, value in report.items() if key != 'items'}
     else:
         selected = {value.strip().casefold() for value in args.reviewed.split(',') if value.strip()}
