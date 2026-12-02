@@ -1,345 +1,5 @@
 {
-  "items": [
-    [
-      "abstract",
-      "JACC: Advances",
-      2026,
-      "Association of Clonal Hematopoiesis Mutations With Incident Atrial Fibrillation: A Systematic Review and Meta-Analysis.",
-      "心血管",
-      "",
-      "https://doi.org/10.1016/j.jacadv.2026.103490",
-      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815477.1/ga1.webp",
-      "Nasrollahizadeh 等 · PubMed Central 收录版",
-      "by-nc-nd",
-      {
-        "width": 3446,
-        "height": 2115,
-        "doi": "10.1016/j.jacadv.2026.103490",
-        "published": "2026-11-20",
-        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2772963X26009129-ga1_lrg.jpg"
-      }
-    ],
-    [
-      "abstract",
-      "JACC: Advances",
-      2026,
-      "Aortic Valve Stenosis Screening Using Deep Learning on Noninvasive Arterial Pressure Waveforms.",
-      "人群研究",
-      "",
-      "https://doi.org/10.1016/j.jacadv.2026.103475",
-      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815475.1/ga1.webp",
-      "Kassab 等 · PubMed Central 收录版",
-      "by-nc-nd",
-      {
-        "width": 3446,
-        "height": 2121,
-        "doi": "10.1016/j.jacadv.2026.103475",
-        "published": "2026-11-20",
-        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2772963X26008975-ga1_lrg.jpg"
-      }
-    ],
-    [
-      "abstract",
-      "JACC: Advances",
-      2026,
-      "Fully Automated, Explainable AI Analysis of Coronary CTA Improves Prediction of Major Cardiovascular Events.",
-      "心血管|人群研究",
-      "",
-      "https://doi.org/10.1016/j.jacadv.2026.103461",
-      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815691.1/ga1.webp",
-      "Gulsun 等 · PubMed Central 收录版",
-      "by-nc-nd",
-      {
-        "width": 3446,
-        "height": 4394,
-        "doi": "10.1016/j.jacadv.2026.103461",
-        "published": "2026-11-19",
-        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2772963X26008835-ga1_lrg.jpg"
-      }
-    ],
-    [
-      "abstract",
-      "JACC: Advances",
-      2026,
-      "Objectively-Measured vs Self-Reported Physical Activity and Coronary Artery Calcification in Older Adults: The ARIC Study.",
-      "心血管",
-      "",
-      "https://doi.org/10.1016/j.jacadv.2026.103530",
-      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814691.1/ga1.webp",
-      "Sun 等 · PubMed Central 收录版",
-      "by-nc-nd",
-      {
-        "width": 1565,
-        "height": 886,
-        "doi": "10.1016/j.jacadv.2026.103530",
-        "published": "2026-11-18"
-      }
-    ],
-    [
-      "abstract",
-      "JACC: Advances",
-      2026,
-      "Thermodynamic Response During Invasive Cardiopulmonary Exercise Testing.",
-      "环境健康|心血管",
-      "",
-      "https://doi.org/10.1016/j.jacadv.2026.103500",
-      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814688.1/ga1.webp",
-      "Miyashita 等 · PubMed Central 收录版",
-      "by-nc-nd",
-      {
-        "width": 3446,
-        "height": 2537,
-        "doi": "10.1016/j.jacadv.2026.103500",
-        "published": "2026-11-18",
-        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2772963X26009221-ga1_lrg.jpg"
-      }
-    ],
-    [
-      "abstract",
-      "JACC: Advances",
-      2026,
-      "Universal ECG Screening for School-Age Children: A Pediatric Cardiology and Public Health Perspective.",
-      "生命历程|心血管|人群研究",
-      "",
-      "https://doi.org/10.1016/j.jacadv.2026.103496",
-      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814719.1/ga1.webp",
-      "Mitani 等 · PubMed Central 收录版",
-      "by-nc-nd",
-      {
-        "width": 3446,
-        "height": 2236,
-        "doi": "10.1016/j.jacadv.2026.103496",
-        "published": "2026-11-18",
-        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2772963X2600918X-ga1_lrg.jpg"
-      }
-    ],
-    [
-      "abstract",
-      "JACC: Advances",
-      2026,
-      "Congestion Assessed With Inferior Vena Cava Ultrasound Predicts Long-Term Outcomes in Acute Decompensated Heart Failure.",
-      "心血管",
-      "",
-      "https://doi.org/10.1016/j.jacadv.2026.103484",
-      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814689.1/ga1.webp",
-      "Sampath-Kumar 等 · PubMed Central 收录版",
-      "by-nc-nd",
-      {
-        "width": 3446,
-        "height": 2903,
-        "doi": "10.1016/j.jacadv.2026.103484",
-        "published": "2026-11-18",
-        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2772963X26009063-ga1_lrg.jpg"
-      }
-    ],
-    [
-      "abstract",
-      "JACC: Advances",
-      2026,
-      "Sex-Specific Phenotypic Architecture in Cardiac Amyloidosis Identified by Explainable Machine Learning.",
-      "心血管",
-      "",
-      "https://doi.org/10.1016/j.jacadv.2026.103480",
-      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814632.1/ga1.webp",
-      "Zaroui 等 · PubMed Central 收录版",
-      "by",
-      {
-        "width": 3446,
-        "height": 1938,
-        "doi": "10.1016/j.jacadv.2026.103480",
-        "published": "2026-11-18",
-        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2772963X26009026-ga1_lrg.jpg"
-      }
-    ],
-    [
-      "abstract",
-      "JACC: Advances",
-      2026,
-      "Atrial Fibrillation and Risk of Late-Onset Dementia: A Danish Nationwide Cohort Study.",
-      "老龄化|心血管|人群研究",
-      "",
-      "https://doi.org/10.1016/j.jacadv.2026.103469",
-      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814629.1/ga1.webp",
-      "Middelfart 等 · PubMed Central 收录版",
-      "by",
-      {
-        "width": 3446,
-        "height": 2522,
-        "doi": "10.1016/j.jacadv.2026.103469",
-        "published": "2026-11-18",
-        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2772963X26008914-ga1_lrg.jpg"
-      }
-    ],
-    [
-      "abstract",
-      "JACC: Advances",
-      2026,
-      "Outcomes Among Patients Receiving Watchman LAAO vs Antiplatelet Therapy: A Report From the GWTG-AFIB Registry.",
-      "心血管",
-      "",
-      "https://doi.org/10.1016/j.jacadv.2026.103458",
-      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814631.1/ga1.webp",
-      "Friedman 等 · PubMed Central 收录版",
-      "by-nc-nd",
-      {
-        "width": 3446,
-        "height": 2520,
-        "doi": "10.1016/j.jacadv.2026.103458",
-        "published": "2026-11-18",
-        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2772963X2600880X-ga1_lrg.jpg"
-      }
-    ],
-    [
-      "abstract",
-      "JACC: Advances",
-      2026,
-      "Nocturnal Respiratory Rate and Variability Predict Long-Term Mortality in Stable Outpatients With Cardiovascular Risk Factors.",
-      "心血管",
-      "",
-      "https://doi.org/10.1016/j.jacadv.2026.103436",
-      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814637.1/ga1.webp",
-      "Padrós-Valls 等 · PubMed Central 收录版",
-      "by",
-      {
-        "width": 3446,
-        "height": 2662,
-        "doi": "10.1016/j.jacadv.2026.103436",
-        "published": "2026-11-18",
-        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2772963X26008586-ga1_lrg.jpg"
-      }
-    ],
-    [
-      "abstract",
-      "JACC: Advances",
-      2026,
-      "Residual Structural, Behavioral, and Social Barriers to Blood Pressure Control in an EHR-Integrated Remote Hypertension Program.",
-      "人群研究",
-      "",
-      "https://doi.org/10.1016/j.jacadv.2026.103476",
-      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814088.1/ga1.webp",
-      "Milani 等 · PubMed Central 收录版",
-      "by",
-      {
-        "width": 3446,
-        "height": 3798,
-        "doi": "10.1016/j.jacadv.2026.103476",
-        "published": "2026-11-17",
-        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2772963X26008987-ga1_lrg.jpg"
-      }
-    ],
-    [
-      "abstract",
-      "JACC: Advances",
-      2026,
-      "Identifying Plasma Proteins for Hypertrophic Cardiomyopathy Penetrance and Severity in Pathogenic Variant Carriers and Noncarriers.",
-      "组学|心血管",
-      "",
-      "https://doi.org/10.1016/j.jacadv.2026.103457",
-      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814151.1/ga1.webp",
-      "Hassanzada 等 · PubMed Central 收录版",
-      "by",
-      {
-        "width": 3446,
-        "height": 1917,
-        "doi": "10.1016/j.jacadv.2026.103457",
-        "published": "2026-11-17",
-        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2772963X26008793-ga1_lrg.jpg"
-      }
-    ],
-    [
-      "abstract",
-      "JACC: Advances",
-      2026,
-      "Heart Failure Phenotyping and Prognosis by CMR-Derived Oxygen Delivery and Extraction.",
-      "心血管",
-      "",
-      "https://doi.org/10.1016/j.jacadv.2026.103494",
-      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814028.1/ga1.webp",
-      "Li 等 · PubMed Central 收录版",
-      "by",
-      {
-        "width": 3446,
-        "height": 2292,
-        "doi": "10.1016/j.jacadv.2026.103494",
-        "published": "2026-11-16",
-        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2772963X26009166-ga1_lrg.jpg"
-      }
-    ],
-    [
-      "abstract",
-      "JACC: Advances",
-      2026,
-      "Fluoroscopy-Only Versus TEE-Guided Left Atrial Appendage Closure: A Comparison of Disk-Type and Plug-Type Devices.",
-      "人群研究",
-      "",
-      "https://doi.org/10.1016/j.jacadv.2026.103493",
-      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814037.1/ga1.webp",
-      "Pan 等 · PubMed Central 收录版",
-      "by",
-      {
-        "width": 3446,
-        "height": 3563,
-        "doi": "10.1016/j.jacadv.2026.103493",
-        "published": "2026-11-16",
-        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2772963X26009154-ga1_lrg.jpg"
-      }
-    ],
-    [
-      "abstract",
-      "JACC: Advances",
-      2026,
-      "Exercise Test Findings in the Long-Term Outcomes After Multisystem Inflammatory Syndrome in Children (MUSIC) Study.",
-      "心血管|人群研究",
-      "",
-      "https://doi.org/10.1016/j.jacadv.2026.103472",
-      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814031.1/ga1.webp",
-      "Sabati 等 · PubMed Central 收录版",
-      "by",
-      {
-        "width": 3446,
-        "height": 2434,
-        "doi": "10.1016/j.jacadv.2026.103472",
-        "published": "2026-11-16",
-        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2772963X2600894X-ga1_lrg.jpg"
-      }
-    ],
-    [
-      "abstract",
-      "Environmental Epidemiology",
-      2026,
-      "Exposure to wildfire smoke and risk of mortality and hospitalization among hemodialysis patients in the Western United States: Effect modification by extreme heat events.",
-      "环境健康|人群研究",
-      "",
-      "https://doi.org/10.1097/ee9.0000000000000541",
-      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13747479.1/ee9-10-e541-g001.webp",
-      "Song 等 · PubMed Central 收录版",
-      "by",
-      {
-        "width": 1600,
-        "height": 883,
-        "doi": "10.1097/ee9.0000000000000541",
-        "published": "2026-11-06"
-      }
-    ],
-    [
-      "abstract",
-      "European Heart Journal – Digital Health",
-      2026,
-      "Artificial intelligence-assisted semi-automated personal health data curation and reuse for myocardial infarction.",
-      "心血管",
-      "",
-      "https://doi.org/10.1093/ehjdh/ztag176",
-      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13809992.1/ztag176_ga.webp",
-      "Liang 等 · PubMed Central 收录版",
-      "by",
-      {
-        "width": 1600,
-        "height": 978,
-        "doi": "10.1093/ehjdh/ztag176",
-        "published": "2026-11-05"
-      }
-    ]
-  ],
+  "items": [],
   "scan": {
     "mode": "weekly",
     "start": "2026-11-03",
@@ -1569,5 +1229,147 @@
       }
     ],
     "candidates": 18
+  },
+  "decisions": {
+    "10.1016/j.jacadv.2026.103490": {
+      "decision": "published",
+      "reason": "把可能的生物过程和荟萃分析结果并排，让机制示意与人群证据各有独立位置。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103490",
+      "indexedDate": "2026-11-20",
+      "confirmedDate": "2026-11-22",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815477/"
+    },
+    "10.1016/j.jacadv.2026.103475": {
+      "decision": "not_selected",
+      "reason": "开发和验证分栏清楚，但主体为常规 ROC 曲线和简短流程，与站内同类图较接近。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103475"
+    },
+    "10.1016/j.jacadv.2026.103461": {
+      "decision": "not_selected",
+      "reason": "主体为常规生存曲线及特征重要性图，文字密集，版式已有同类示例。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103461"
+    },
+    "10.1016/j.jacadv.2026.103530": {
+      "decision": "published",
+      "reason": "上下两排沿用同一阅读顺序，先辨认测量工具，再核对对应的剂量反应曲线。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103530",
+      "indexedDate": "2026-11-18",
+      "confirmedDate": "2026-11-19",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814691/"
+    },
+    "10.1016/j.jacadv.2026.103500": {
+      "decision": "not_selected",
+      "reason": "常规三栏单组测量与结果，与本周其他图的结构相似。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103500"
+    },
+    "10.1016/j.jacadv.2026.103496": {
+      "decision": "not_selected",
+      "reason": "主体为三栏文字比较和箭头，缺少数据或新的组织方法。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103496"
+    },
+    "10.1016/j.jacadv.2026.103484": {
+      "decision": "not_selected",
+      "reason": "主体为回归统计表和常规两组随访折线图。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103484"
+    },
+    "10.1016/j.jacadv.2026.103480": {
+      "decision": "published",
+      "reason": "三个病型共享同一组比较项目，色块贯穿样本、聚类和表型结果。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103480",
+      "indexedDate": "2026-11-18",
+      "confirmedDate": "2026-11-19",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814632/"
+    },
+    "10.1016/j.jacadv.2026.103469": {
+      "decision": "published",
+      "reason": "把人群匹配放在左栏，将核心效应值和时间变化分开放置，先让读者抓住比较对象。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103469",
+      "indexedDate": "2026-11-18",
+      "confirmedDate": "2026-11-19",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814629/"
+    },
+    "10.1016/j.jacadv.2026.103458": {
+      "decision": "not_selected",
+      "reason": "森林图和计数条形图的标准并排布局，说明文字较密。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103458"
+    },
+    "10.1016/j.jacadv.2026.103436": {
+      "decision": "published",
+      "reason": "上排从测量设备、原始信号走到风险分组，下排再用生存曲线和点区间图承接。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103436",
+      "indexedDate": "2026-11-18",
+      "confirmedDate": "2026-11-19",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814637/"
+    },
+    "10.1016/j.jacadv.2026.103476": {
+      "decision": "published",
+      "reason": "竖向排布项目流程与行动建议，三类障碍在横向与对应建议对齐。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103476",
+      "indexedDate": "2026-11-17",
+      "confirmedDate": "2026-11-18",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814088/"
+    },
+    "10.1016/j.jacadv.2026.103457": {
+      "decision": "published",
+      "reason": "四栏串起发现、UK Biobank 验证、蛋白优选和临床结局，使各环节的数据来源可追踪。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103457",
+      "indexedDate": "2026-11-17",
+      "confirmedDate": "2026-11-17",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814151/"
+    },
+    "10.1016/j.jacadv.2026.103494": {
+      "decision": "published",
+      "reason": "把测量原理和预后分层放在循环示意两侧，读者可以顺着图看出指标如何产生和使用。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103494",
+      "indexedDate": "2026-11-16",
+      "confirmedDate": "2026-11-17",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814028/",
+      "thirdPartyRights": "https://smart.servier.com/",
+      "thirdPartyCredit": "Adapted from Servier Medical Art, CC BY 4.0"
+    },
+    "10.1016/j.jacadv.2026.103493": {
+      "decision": "not_selected",
+      "reason": "主体为组间比较表，视觉呈现与正文常规表格接近。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103493"
+    },
+    "10.1016/j.jacadv.2026.103472": {
+      "decision": "not_selected",
+      "reason": "常见的队列、检查项目、主要结果三栏，同模板作品已收录。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103472"
+    },
+    "10.1097/ee9.0000000000000541": {
+      "decision": "published",
+      "reason": "将单独暴露与共同暴露纳入同一框架，在独立的小块里放入暴露测量和效应值。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1097/ee9.0000000000000541",
+      "indexedDate": "2026-11-06",
+      "confirmedDate": "2026-11-30",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13747479/"
+    },
+    "10.1093/ehjdh/ztag176": {
+      "decision": "published",
+      "reason": "横向串联数据纳入、标准化和质控，再在下排对齐每一步的实际结果。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1093/ehjdh/ztag176",
+      "indexedDate": "2026-11-05",
+      "confirmedDate": "2026-11-05",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13809992/"
+    }
   }
 }
