@@ -1,0 +1,236 @@
+{
+  "dateCorrections": [],
+  "figures": [
+    ["abstract","JACC: Advances",2026,"克隆性造血与房颤风险",["心血管","荟萃分析","机制示意图"],"把可能的生物过程和荟萃分析结果并排，让机制示意与人群证据各有独立位置。","https://doi.org/10.1016/j.jacadv.2026.103490","https://pmc-oa-opendata.s3.amazonaws.com/PMC13815477.1/ga1.webp","Nasrollahizadeh 等 · Central Illustration","by-nc-nd",{"doi":"10.1016/j.jacadv.2026.103490","published":"2026-11-22","datePrecision":"day","width":1600,"height":982,"titleEn":"Association of Clonal Hematopoiesis Mutations With Incident Atrial Fibrillation: A Systematic Review and Meta-Analysis.","noteEn":"Parallel panels keep proposed mechanisms and meta-analytic evidence visually distinct.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC13815477/","pmc":"PMC13815477","reviewedDate":"2026-12-02"}],
+    ["abstract","JACC: Advances",2026,"ARIC 队列中两种体力活动测量与冠脉钙化",["ARIC","心血管","老龄化","队列研究","小多图"],"上下两排沿用同一阅读顺序，先辨认测量工具，再核对对应的剂量反应曲线。","https://doi.org/10.1016/j.jacadv.2026.103530","https://pmc-oa-opendata.s3.amazonaws.com/PMC13814691.1/ga1.webp","Sun 等 · Central Illustration","by-nc-nd",{"doi":"10.1016/j.jacadv.2026.103530","published":"2026-11-19","datePrecision":"day","width":1565,"height":886,"titleEn":"Objectively-Measured vs Self-Reported Physical Activity and Coronary Artery Calcification in Older Adults: The ARIC Study.","noteEn":"Aligned rows pair each activity measurement with its corresponding dose–response curve.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC13814691/","pmc":"PMC13814691","reviewedDate":"2026-12-02"}],
+    ["abstract","JACC: Advances",2026,"心脏淀粉样变的性别差异和表型聚类",["心血管","分层比较","多面板组图"],"三个病型共享同一组比较项目，色块贯穿样本、聚类和表型结果。","https://doi.org/10.1016/j.jacadv.2026.103480","https://pmc-oa-opendata.s3.amazonaws.com/PMC13814632.1/ga1.webp","Zaroui 等 · Central Illustration","by",{"doi":"10.1016/j.jacadv.2026.103480","published":"2026-11-19","datePrecision":"day","width":1600,"height":900,"titleEn":"Sex-Specific Phenotypic Architecture in Cardiac Amyloidosis Identified by Explainable Machine Learning.","noteEn":"Three disease subtypes share comparison rows, with color connecting clusters and phenotypes.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC13814632/","pmc":"PMC13814632","reviewedDate":"2026-12-02"}],
+    ["abstract","JACC: Advances",2026,"丹麦全国队列中的房颤与晚发痴呆",["队列研究","老龄化","心血管","研究流程图"],"把人群匹配放在左栏，将核心效应值和时间变化分开放置，先让读者抓住比较对象。","https://doi.org/10.1016/j.jacadv.2026.103469","https://pmc-oa-opendata.s3.amazonaws.com/PMC13814629.1/ga1.webp","Middelfart 等 · Central Illustration","by",{"doi":"10.1016/j.jacadv.2026.103469","published":"2026-11-19","datePrecision":"day","width":1600,"height":1171,"titleEn":"Atrial Fibrillation and Risk of Late-Onset Dementia: A Danish Nationwide Cohort Study.","noteEn":"A dedicated cohort column supports a main estimate and separate panels for time patterns.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC13814629/","pmc":"PMC13814629","reviewedDate":"2026-12-02"}],
+    ["abstract","JACC: Advances",2026,"夜间呼吸频率与长期死亡风险",["队列研究","睡眠","心血管","森林图与点区间图"],"上排从测量设备、原始信号走到风险分组，下排再用生存曲线和点区间图承接。","https://doi.org/10.1016/j.jacadv.2026.103436","https://pmc-oa-opendata.s3.amazonaws.com/PMC13814637.1/ga1.webp","Padrós-Valls 等 · Central Illustration","by",{"doi":"10.1016/j.jacadv.2026.103436","published":"2026-11-19","datePrecision":"day","width":1600,"height":1236,"titleEn":"Nocturnal Respiratory Rate and Variability Predict Long-Term Mortality in Stable Outpatients With Cardiovascular Risk Factors.","noteEn":"The top row converts a measured signal into risk groups, and aligned lower plots show outcomes.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC13814637/","pmc":"PMC13814637","reviewedDate":"2026-12-02"}],
+    ["abstract","JACC: Advances",2026,"远程高血压照护中持续存在的障碍",["心血管","卫生服务","高血压","研究流程图"],"竖向排布项目流程与行动建议，三类障碍在横向与对应建议对齐。","https://doi.org/10.1016/j.jacadv.2026.103476","https://pmc-oa-opendata.s3.amazonaws.com/PMC13814088.1/ga1.webp","Milani 等 · Central Illustration","by",{"doi":"10.1016/j.jacadv.2026.103476","published":"2026-11-18","datePrecision":"day","width":1600,"height":1763,"titleEn":"Residual Structural, Behavioral, and Social Barriers to Blood Pressure Control in an EHR-Integrated Remote Hypertension Program.","noteEn":"A vertical narrative separates program flow from barriers and aligns each response.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC13814088/","pmc":"PMC13814088","reviewedDate":"2026-12-02"}],
+    ["abstract","JACC: Advances",2026,"肥厚型心肌病的血浆蛋白组发现与验证",["心血管","蛋白组","组学","UK Biobank","研究流程图"],"四栏串起发现、UK Biobank 验证、蛋白优选和临床结局，使各环节的数据来源可追踪。","https://doi.org/10.1016/j.jacadv.2026.103457","https://pmc-oa-opendata.s3.amazonaws.com/PMC13814151.1/ga1.webp","Hassanzada 等 · Central Illustration","by",{"doi":"10.1016/j.jacadv.2026.103457","published":"2026-11-17","datePrecision":"day","width":1600,"height":890,"titleEn":"Identifying Plasma Proteins for Hypertrophic Cardiomyopathy Penetrance and Severity in Pathogenic Variant Carriers and Noncarriers.","noteEn":"Four columns track discovery, UK Biobank replication, prioritization, and outcomes.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC13814151/","pmc":"PMC13814151","reviewedDate":"2026-12-02"}],
+    ["abstract","JACC: Advances",2026,"用心脏磁共振刻画心衰的氧供与氧提取",["心血管","心力衰竭","医学影像","机制示意图"],"把测量原理和预后分层放在循环示意两侧，读者可以顺着图看出指标如何产生和使用。","https://doi.org/10.1016/j.jacadv.2026.103494","https://pmc-oa-opendata.s3.amazonaws.com/PMC13814028.1/ga1.webp","Li 等 · Central Illustration · 插图元素改编自 Servier Medical Art（CC BY 4.0）","by",{"doi":"10.1016/j.jacadv.2026.103494","published":"2026-11-17","datePrecision":"day","width":1600,"height":1064,"titleEn":"Heart Failure Phenotyping and Prognosis by CMR-Derived Oxygen Delivery and Extraction.","noteEn":"A central circulation diagram connects measurement to clinical stratification.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC13814028/","pmc":"PMC13814028","reviewedDate":"2026-12-02","thirdPartyRights":"https://smart.servier.com/","thirdPartyCredit":"Adapted from Servier Medical Art, CC BY 4.0"}],
+    ["abstract","Environmental Epidemiology",2026,"山火烟霾、极端高温与透析人群健康风险",["环境健康","空气污染","气候与温度","暴露组","人群研究"],"将单独暴露与共同暴露纳入同一框架，在独立的小块里放入暴露测量和效应值。","https://doi.org/10.1097/ee9.0000000000000541","https://pmc-oa-opendata.s3.amazonaws.com/PMC13747479.1/ee9-10-e541-g001.webp","Song 等 · Graphical Abstract","by",{"doi":"10.1097/ee9.0000000000000541","published":"2026-11-30","datePrecision":"day","width":1600,"height":883,"titleEn":"Exposure to wildfire smoke and risk of mortality and hospitalization among hemodialysis patients in the Western United States: Effect modification by extreme heat events.","noteEn":"Separate blocks explain exposure measurement and effect estimates within the same exposure framework.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC13747479/","pmc":"PMC13747479","reviewedDate":"2026-12-02"}],
+    ["abstract","European Heart Journal – Digital Health",2026,"用于心肌梗死照护的 AI 辅助健康数据整理",["心血管","数字医学","健康数据","研究流程图"],"横向串联数据纳入、标准化和质控，再在下排对齐每一步的实际结果。","https://doi.org/10.1093/ehjdh/ztag176","https://pmc-oa-opendata.s3.amazonaws.com/PMC13809992.1/ztag176_ga.webp","Liang 等 · Graphical Abstract","by",{"doi":"10.1093/ehjdh/ztag176","published":"2026-11-05","datePrecision":"day","width":1600,"height":978,"titleEn":"Artificial intelligence-assisted semi-automated personal health data curation and reuse for myocardial infarction.","noteEn":"Aligned rows connect the data workflow to measurable outputs for collection, quality, and reuse.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC13809992/","pmc":"PMC13809992","reviewedDate":"2026-12-02"}],
+    ["abstract","JACC: Advances",2026,"美国心血管健康公平热图",["地理地图","卫生服务","心血管"],"以地图居中，六个外侧说明框连接地图与筛查、服务配置等应用。","https://doi.org/10.1016/j.jacadv.2026.103437","https://pmc-oa-opendata.s3.amazonaws.com/PMC13810221.1/ga1.webp","Makaryus 等 · Central Illustration","by-nc-nd",{"doi":"10.1016/j.jacadv.2026.103437","published":"2026-11-18","datePrecision":"day","width":1476,"height":886,"titleEn":"The ACC Health Equity Heat Map","noteEn":"The map stays central while six peripheral panels explain how readers might use it.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC13810221/","pmc":"PMC13810221","reviewedDate":"2026-12-02"}],
+    ["figures","European Journal of Epidemiology",2020,"LifeCycle 儿童队列的生命历程研究框架",["生命历程","多队列","时间轴","研究流程图"],"以横向生命阶段作统一时间尺，再用不同起点和长度的色带标出暴露、发育与风险因素的观察窗口。","https://doi.org/10.1007/s10654-020-00662-z","https://media.springernature.com/original/springer-static/image/art%3A10.1007%2Fs10654-020-00662-z/MediaObjects/10654_2020_662_Fig3_HTML.png","Jaddoe 等 · Fig. 3","by",{"doi":"10.1007/s10654-020-00662-z","published":"2020-07-23","datePrecision":"day","width":2030,"height":1631,"titleEn":"The LifeCycle Project-EU Child Cohort Network: a federated analysis infrastructure and harmonized data of more than 250,000 children and parents","noteEn":"Horizontal life stages give staggered exposure and developmental bands one shared time axis.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC7387322/","pmc":"PMC7387322"}],
+    ["figures","European Journal of Epidemiology",2020,"出生队列暴露组研究中的组学分析工具",["暴露组","组学","方法示意图"],"三行分别对应网络探索、降维和多步分析，每行先用小图解释问题，再注明适用工具。","https://doi.org/10.1007/s10654-020-00625-4","https://media.springernature.com/original/springer-static/image/art%3A10.1007%2Fs10654-020-00625-4/MediaObjects/10654_2020_625_Fig1_HTML.png","Santos 等 · Fig. 1","by",{"doi":"10.1007/s10654-020-00625-4","published":"2020-03-27","datePrecision":"day","width":1777,"height":1407,"titleEn":"Applying the exposome concept in birth cohort research: a review of statistical approaches","noteEn":"Rows align the research question, a simple schematic, and the matching omics tool.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC7154018/","pmc":"PMC7154018"}],
+    ["figures","Genome Medicine",2020,"孕周与儿童 DNA 甲基化的多队列分析",["队列研究","多队列","表观基因组","研究流程图"],"先拆开两种分析人群，中间标出共同筛选阈值，末端汇入独立复核和功能解释。","https://doi.org/10.1186/s13073-020-0716-9","https://media.springernature.com/original/springer-static/image/art%3A10.1186%2Fs13073-020-0716-9/MediaObjects/13073_2020_716_Fig1_HTML.png","Merid 等 · Fig. 1","by",{"doi":"10.1186/s13073-020-0716-9","published":"2020-03-02","datePrecision":"day","width":1946,"height":1186,"titleEn":"Epigenome-wide meta-analysis of blood DNA methylation in newborns and children identifies numerous loci related to gestational age","noteEn":"Parallel analysis populations converge at a common threshold before independent replication and interpretation.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC7050134/","pmc":"PMC7050134"}],
+    ["figures","Environmental Epidemiology",2021,"ATHLETE 的早期生命暴露组研究框架",["暴露组","环境健康","生命历程","多队列"],"从上到下分为数据与工具、纵向证据、证据转化，便于区分建库、分析和实际应用。","https://doi.org/10.1097/EE9.0000000000000166","https://pmc-oa-opendata.s3.amazonaws.com/PMC8683140.1/ee9-5-e166-g001.jpg","Vrijheid 等 · Figure 1.","by-nc-nd",{"doi":"10.1097/ee9.0000000000000166","published":"2021-10-01","datePrecision":"day","width":800,"height":805,"titleEn":"Advancing tools for human early lifecourse exposome research and translation (ATHLETE)","noteEn":"Three stacked layers distinguish data and tools, longitudinal evidence, and knowledge translation.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC8683140/","pmc":"PMC8683140"}],
+    ["figures","The BMJ",2021,"职业认知刺激、血浆蛋白和痴呆的多队列研究设计",["多队列","队列研究","老龄化","蛋白组","研究流程图"],"用不同分支交代三项分析如何取样，保留每一步的可用样本量。","https://doi.org/10.1136/bmj.n1804","https://pmc-oa-opendata.s3.amazonaws.com/PMC8372196.1/kivm064249.f1.jpg","Kivimäki 等 · Fig 1","by",{"doi":"10.1136/bmj.n1804","published":"2021-08-19","datePrecision":"day","width":708,"height":751,"titleEn":"Cognitive stimulation in the workplace, plasma proteins, and risk of dementia: three analyses of population cohort studies","noteEn":"A single flow traces how the cohort pool yields the distinct analytic samples and reports the count at each step.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC8372196/","pmc":"PMC8372196"}],
+    ["figures","Nature Communications",2022,"HELIX 儿童早期暴露组与多组学研究流程",["暴露组","生命历程","多队列","组学","研究流程图"],"将孕期和儿童期暴露并列，右侧接入不同分子层级，下面独立给出分析与解释步骤。","https://doi.org/10.1038/s41467-022-34422-2","https://media.springernature.com/original/springer-static/image/art%3A10.1038%2Fs41467-022-34422-2/MediaObjects/41467_2022_34422_Fig1_HTML.png","Maitre 等 · Fig. 1","by",{"doi":"10.1038/s41467-022-34422-2","published":"2022-11-21","datePrecision":"day","width":2000,"height":2338,"titleEn":"Multi-omics signatures of the human early life exposome","noteEn":"Pregnancy and childhood exposures align with molecular layers above the analysis and interpretation panels.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC9678903/","pmc":"PMC9678903"}],
+    ["figures","Nature Medicine",2022,"基于代谢组的多疾病风险预测设计",["代谢组","组学","多队列","UK Biobank","风险预测"],"训练队列和外部队列分排布置，末尾用矩阵汇总预测结局，保留各数据集在分析中的角色。","https://doi.org/10.1038/s41591-022-01980-3","https://media.springernature.com/original/springer-static/image/art%3A10.1038%2Fs41591-022-01980-3/MediaObjects/41591_2022_1980_Fig1_HTML.png","Buergel 等 · Fig. 1","by",{"doi":"10.1038/s41591-022-01980-3","published":"2022-09-22","datePrecision":"day","width":2119,"height":2321,"titleEn":"Metabolomic profiles predict individual multidisease outcomes","noteEn":"Separate rows clarify the roles of training and external cohorts before a matrix summarizes predicted outcomes.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC9671812/","pmc":"PMC9671812"}],
+    ["figures","Nature Communications",2022,"新生儿与婴儿化学暴露的生物监测框架",["暴露组","生命历程","环境健康","方法示意图"],"把人体暴露、样本分析与疾病及人群结局摆到同一个环形框架中，箭头标出不同证据路径。","https://doi.org/10.1038/s41467-022-30204-y","https://media.springernature.com/original/springer-static/image/art%3A10.1038%2Fs41467-022-30204-y/MediaObjects/41467_2022_30204_Fig1_HTML.png","Jamnik 等 · Fig. 1","by",{"doi":"10.1038/s41467-022-30204-y","published":"2022-05-12","datePrecision":"day","width":1748,"height":1367,"titleEn":"Next-generation biomonitoring of the early-life chemical exposome in neonatal and infant development","noteEn":"A circular framework links chemical exposure and sampling to disease and population evidence pathways.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC9098442/","pmc":"PMC9098442"}],
+    ["figures","Exposome",2022,"青少年队列的多维暴露组因子模型",["暴露组","多队列","青少年","网络图"],"左侧保留暴露域，右侧标出共同因子，再用线型和颜色分别编码载荷的强度与方向。","https://doi.org/10.1093/exposome/osac010","https://pmc-oa-opendata.s3.amazonaws.com/PMC9798749.1/osac010f2.jpg","Moore 等 · Figure 2.","by",{"doi":"10.1093/exposome/osac010","published":"2022-12-14","datePrecision":"day","width":800,"height":854,"titleEn":"Modeling environment through a general exposome factor in two independent adolescent cohorts","noteEn":"A shared factor appears on the right while line weight and color carry different information about loadings.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC9798749/","pmc":"PMC9798749"}],
+    ["figures","BMJ Open",2022,"ECHO-PATHWAYS 队列地点的二氧化氮暴露图",["多队列","空气污染","地理地图","小多图"],"六张城市小地图使用同一色标，再用不同符号区分各队列的参与者位置。","https://doi.org/10.1136/bmjopen-2022-064288","https://pmc-oa-opendata.s3.amazonaws.com/PMC9594508.1/bmjopen-2022-064288f03.jpg","LeWinn 等 · Figure 3","by-nc",{"doi":"10.1136/bmjopen-2022-064288","published":"2022-10-21","datePrecision":"day","width":709,"height":992,"titleEn":"Cohort profile: the ECHO prenatal and early childhood pathways to health consortium (ECHO-PATHWAYS)","noteEn":"Six small maps share a concentration scale while symbols distinguish cohort locations.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC9594508/","pmc":"PMC9594508"}],
+    ["cover","Aging Cell",2026,"太空暴露与表观遗传年龄封面",["期刊封面","老龄化"],"斜贯画面的 DNA 链把宇航员、人生阶段和表盘串在一起，金色路线在深色背景上维持阅读方向。","https://doi.org/10.1111/acel.70415","https://pmc-oa-opendata.s3.amazonaws.com/PMC12906796.1/PMC12906796.1.pdf","Fuentealba 等 · Aging Cell Featured Cover","by",{"doi":"10.1111/acel.70415","issueDate":"2026-02-01","published":"2026-02-15","datePrecision":"month","width":1778,"height":2337,"titleEn":"Aging Cell cover on space exposure and epigenetic age","noteEn":"A diagonal DNA strand connects astronaut, life stages, and a clock against a dark background.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC12906796/","pdfCover":true}],
+    ["cover","Aging Cell",2026,"肾脏老化中线粒体结构变化的封面",["期刊封面","老龄化"],"中央放大膜结构，周围散布较小的线粒体形态，中心亮度和尺度共同建立主次。","https://doi.org/10.1111/acel.70585","https://pmc-oa-opendata.s3.amazonaws.com/PMC13251613.1/PMC13251613.1.pdf","Katti 等 · Aging Cell Featured Cover","by",{"doi":"10.1111/acel.70585","issueDate":"2026-06-01","published":"2026-06-10","datePrecision":"month","width":1778,"height":2337,"titleEn":"Aging Cell cover on mitochondrial structure and kidney ageing","noteEn":"A luminous enlarged membrane structure anchors a field of smaller mitochondrial forms.","rightsSource":"https://pmc.ncbi.nlm.nih.gov/articles/PMC13251613/","pdfCover":true}],
+    ["cover","Nature",2026,"夜间灯光变化的 Nature 封面原作",["期刊封面","地理地图","空间暴露"],"暗色地球保留地理轮廓，金色和紫色直接表现灯光增强和减弱。此处展示 NASA 发布的封面原作，完整期刊排版见原刊。","https://www.nature.com/nature/volumes/652/issues/8109","https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/picturing-earth-in-a-new-light/nightlights_20142022_lrg.jpg","Michala Garrison · NASA Earth Observatory · 封面原作","nasa",{"issueDate":"2026-04-09","datePrecision":"day","width":2539,"height":3366,"titleEn":"Original data visualization used on the Nature nighttime lights cover","noteEn":"A dark globe retains geography while gold and purple encode brightening and dimming. This is the NASA visualization used for the cover.","rightsSource":"https://science.nasa.gov/earth/faq/","artworkSource":"https://science.nasa.gov/earth/earth-observatory/picturing-earth-in-a-new-light/","issueArtwork":true}]
+  ],
+  "weeklyDecisions": {
+    "10.1016/j.jacadv.2026.103490": {
+      "decision": "published",
+      "reason": "把可能的生物过程和荟萃分析结果并排，让机制示意与人群证据各有独立位置。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103490",
+      "indexedDate": "2026-11-20",
+      "confirmedDate": "2026-11-22",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815477/"
+    },
+    "10.1016/j.jacadv.2026.103475": {
+      "decision": "not_selected",
+      "reason": "开发和验证分栏清楚，但主体为常规 ROC 曲线和简短流程，与站内同类图较接近。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103475"
+    },
+    "10.1016/j.jacadv.2026.103461": {
+      "decision": "not_selected",
+      "reason": "主体为常规生存曲线及特征重要性图，文字密集，版式已有同类示例。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103461"
+    },
+    "10.1016/j.jacadv.2026.103530": {
+      "decision": "published",
+      "reason": "上下两排沿用同一阅读顺序，先辨认测量工具，再核对对应的剂量反应曲线。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103530",
+      "indexedDate": "2026-11-18",
+      "confirmedDate": "2026-11-19",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814691/"
+    },
+    "10.1016/j.jacadv.2026.103500": {
+      "decision": "not_selected",
+      "reason": "常规三栏单组测量与结果，与本周其他图的结构相似。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103500"
+    },
+    "10.1016/j.jacadv.2026.103496": {
+      "decision": "not_selected",
+      "reason": "主体为三栏文字比较和箭头，缺少数据或新的组织方法。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103496"
+    },
+    "10.1016/j.jacadv.2026.103484": {
+      "decision": "not_selected",
+      "reason": "主体为回归统计表和常规两组随访折线图。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103484"
+    },
+    "10.1016/j.jacadv.2026.103480": {
+      "decision": "published",
+      "reason": "三个病型共享同一组比较项目，色块贯穿样本、聚类和表型结果。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103480",
+      "indexedDate": "2026-11-18",
+      "confirmedDate": "2026-11-19",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814632/"
+    },
+    "10.1016/j.jacadv.2026.103469": {
+      "decision": "published",
+      "reason": "把人群匹配放在左栏，将核心效应值和时间变化分开放置，先让读者抓住比较对象。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103469",
+      "indexedDate": "2026-11-18",
+      "confirmedDate": "2026-11-19",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814629/"
+    },
+    "10.1016/j.jacadv.2026.103458": {
+      "decision": "not_selected",
+      "reason": "森林图和计数条形图的标准并排布局，说明文字较密。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103458"
+    },
+    "10.1016/j.jacadv.2026.103436": {
+      "decision": "published",
+      "reason": "上排从测量设备、原始信号走到风险分组，下排再用生存曲线和点区间图承接。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103436",
+      "indexedDate": "2026-11-18",
+      "confirmedDate": "2026-11-19",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814637/"
+    },
+    "10.1016/j.jacadv.2026.103476": {
+      "decision": "published",
+      "reason": "竖向排布项目流程与行动建议，三类障碍在横向与对应建议对齐。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103476",
+      "indexedDate": "2026-11-17",
+      "confirmedDate": "2026-11-18",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814088/"
+    },
+    "10.1016/j.jacadv.2026.103457": {
+      "decision": "published",
+      "reason": "四栏串起发现、UK Biobank 验证、蛋白优选和临床结局，使各环节的数据来源可追踪。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103457",
+      "indexedDate": "2026-11-17",
+      "confirmedDate": "2026-11-17",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814151/"
+    },
+    "10.1016/j.jacadv.2026.103494": {
+      "decision": "published",
+      "reason": "把测量原理和预后分层放在循环示意两侧，读者可以顺着图看出指标如何产生和使用。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103494",
+      "indexedDate": "2026-11-16",
+      "confirmedDate": "2026-11-17",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814028/",
+      "thirdPartyRights": "https://smart.servier.com/",
+      "thirdPartyCredit": "Adapted from Servier Medical Art, CC BY 4.0"
+    },
+    "10.1016/j.jacadv.2026.103493": {
+      "decision": "not_selected",
+      "reason": "主体为组间比较表，视觉呈现与正文常规表格接近。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103493"
+    },
+    "10.1016/j.jacadv.2026.103472": {
+      "decision": "not_selected",
+      "reason": "常见的队列、检查项目、主要结果三栏，同模板作品已收录。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1016/j.jacadv.2026.103472"
+    },
+    "10.1097/ee9.0000000000000541": {
+      "decision": "published",
+      "reason": "将单独暴露与共同暴露纳入同一框架，在独立的小块里放入暴露测量和效应值。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1097/ee9.0000000000000541",
+      "indexedDate": "2026-11-06",
+      "confirmedDate": "2026-11-30",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13747479/"
+    },
+    "10.1093/ehjdh/ztag176": {
+      "decision": "published",
+      "reason": "横向串联数据纳入、标准化和质控，再在下排对齐每一步的实际结果。",
+      "reviewDate": "2026-12-02",
+      "source": "https://doi.org/10.1093/ehjdh/ztag176",
+      "indexedDate": "2026-11-05",
+      "confirmedDate": "2026-11-05",
+      "rightsSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13809992/"
+    }
+  },
+  "sourceChecks": [
+    {
+      "type": "weekly",
+      "doi": "10.1093/eurheartj/ehag917",
+      "source": "https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehag917/9051578",
+      "decision": "withheld",
+      "reason": "原刊标注 CC BY 4.0。可取得的预览为 520 × 580，关键小字难以辨认，高清原图待确认。"
+    },
+    {
+      "type": "weekly",
+      "doi": "10.1093/eurheartj/ehag935",
+      "source": "https://academic.oup.com/eurheartj/advance-article-abstract/doi/10.1093/eurheartj/ehag935/9122052",
+      "decision": "withheld",
+      "reason": "原刊使用标准出版许可，未确认图文摘要的再展示权利。"
+    },
+    {
+      "type": "weekly",
+      "doi": "10.1016/j.jacc.2026.07.015",
+      "source": "https://www.jacc.org/doi/abs/10.1016/j.jacc.2026.07.015",
+      "decision": "outside_week",
+      "reason": "2026 年 12 月为编入期次日期，首次在线发表早于本期扫描。"
+    },
+    {
+      "type": "weekly",
+      "doi": "10.1016/j.jacadv.2026.103443",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13771925/",
+      "decision": "not_selected",
+      "reason": "研究人群、模型和常规 ROC 曲线的版式已有近似示例。"
+    },
+    {
+      "type": "cover",
+      "source": "https://www.science.org/toc/science/current",
+      "decision": "withheld",
+      "reason": "查到期次目录，未确认所查封面可在独立图集展示。"
+    },
+    {
+      "type": "cover",
+      "source": "https://www.nature.com/nm/volumes/32",
+      "decision": "withheld",
+      "reason": "查阅了该卷样例的封面说明，原作再展示许可和高清文件未同时确认。"
+    },
+    {
+      "type": "cover",
+      "source": "https://www.cell.com/cell/issues",
+      "decision": "source_unavailable",
+      "reason": "期次目录请求返回 403。Cell Press 的制作说明指出部分封面由作者或受聘艺术家绘制，需逐图核对。"
+    },
+    {
+      "type": "cover",
+      "source": "https://journals.plos.org/plosmedicine/article?id=10.1371/image.pmed.v22.i04",
+      "decision": "not_selected",
+      "reason": "该期配图为操作研究记录的照片，可借鉴的图面组织较少。"
+    }
+  ],
+  "historyScope": {
+    "from": "2020-01-01",
+    "until": "2022-12-31",
+    "themes": [
+      "暴露组",
+      "生命历程",
+      "多队列",
+      "组学"
+    ],
+    "method": "按主题选取有明确图面组织特点的图，核对出版记录、清晰度和再展示许可。"
+  }
+}
