@@ -4,7 +4,7 @@ on:
     - cron: "20 1 * * 1"
   push:
     branches: [main]
-    paths: [index.html, .github/workflows/figure-gallery.yml, assets/gallery-search.js, assets/gallery-style.css, tools/update_site.py, tools/promote_history.py, tools/update_weekly.py, tools/publish_2025.py, data/reviews/2025-figures.json, data/reviews/2023-2024-priority-figures.json]
+    paths: [index.html, .github/workflows/figure-gallery.yml, assets/gallery-search.js, assets/gallery-style.css, tools/update_site.py, tools/promote_history.py, tools/update_weekly.py, tools/publish_2025.py, data/reviews/2025-figures.json, data/reviews/2023-2024-priority-figures.json, data/reviews/curated-supplements.json]
   workflow_dispatch:
     inputs:
       mode:
