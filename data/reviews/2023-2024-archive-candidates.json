@@ -6716,109 +6716,51 @@
           "decision": "figure_credit_needs_review",
           "reason": "Individual figure adaptation or third-party content was flagged in visual review, and reuse for a separate gallery was not confirmed."
         },
-        "10.1093/ije/dyad162
-        
-        ": {
-          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10859141
-        
-        
-        
-        /",
+        "10.1093/ije/dyad162": {
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10859141/",
           "decision": "higher_resolution_needed",
           "reason": "The 653 × 1040 original archived image contains dense panel labels. A legible higher-resolution original was not confirmed."
         },
-        "10.1016/j.lanwpc.2023.100779
-        
-        ": {
-          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10398595
-        
-        
-        
-        /",
+        "10.1016/j.lanwpc.2023.100779": {
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10398595/",
           "decision": "figure_credit_needs_review",
           "reason": "The article credits illustrations made with BioRender. Matching rights for this specific illustration were not confirmed."
         },
-        "10.1016/j.xgen.2023.100326
-        
-        ": {
-          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10363821
-        
-        
-        
-        /",
+        "10.1016/j.xgen.2023.100326": {
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10363821/",
           "decision": "figure_credit_needs_review",
           "reason": "Article acknowledgements identify use of BioRender in the abstract, central illustration or figures. Independent gallery reuse was not confirmed."
         },
-        "10.1016/j.xgen.2024.100506
-        
-        ": {
-          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10943581
-        
-        
-        
-        /",
+        "10.1016/j.xgen.2024.100506": {
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10943581/",
           "decision": "figure_credit_needs_review",
           "reason": "Article acknowledgements identify use of BioRender in the abstract, central illustration or figures. Independent gallery reuse was not confirmed."
         },
-        "10.1038/s41467-022-35742-z
-        
-        ": {
-          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9842661
-        
-        
-        
-        /",
+        "10.1038/s41467-022-35742-z": {
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9842661/",
           "decision": "figure_credit_needs_review",
           "reason": "The article credits illustrations made with BioRender. Matching rights for this specific illustration were not confirmed."
         },
-        "10.1038/s41467-023-41300-y
-        
-        ": {
-          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10485022
-        
-        
-        
-        /",
+        "10.1038/s41467-023-41300-y": {
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10485022/",
           "decision": "figure_credit_needs_review",
           "reason": "The figure caption identifies third-party material or illustration credits. Reuse for a separate gallery could not be confirmed."
         },
-        "10.1038/s41467-024-48229-w
-        
-        ": {
-          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11109224
-        
-        
-        
-        /",
+        "10.1038/s41467-024-48229-w": {
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11109224/",
           "decision": "figure_credit_needs_review",
           "reason": "The figure caption identifies third-party material or illustration credits. Reuse for a separate gallery could not be confirmed."
         }
       },
       "reopenedForPublication": [
-        "10.1038/s41467-024-51795-8
-        
-        ",
-        "10.1038/s41467-024-51824-6
-        
-        ",
-        "10.1038/s41467-024-53623-5
-        
-        ",
-        "10.59717/j.xinn-med.2023.100023
-        
-        ",
-        "10.59717/j.xinn-med.2024.100057
-        
-        ",
-        "10.59717/j.xinn-med.2024.100066
-        
-        ",
-        "10.59717/j.xinn-med.2024.100082
-        
-        ",
-        "10.59717/j.xinn-med.2024.100092
-        
-        "
+        "10.1038/s41467-024-51795-8",
+        "10.1038/s41467-024-51824-6",
+        "10.1038/s41467-024-53623-5",
+        "10.59717/j.xinn-med.2023.100023",
+        "10.59717/j.xinn-med.2024.100057",
+        "10.59717/j.xinn-med.2024.100066",
+        "10.59717/j.xinn-med.2024.100082",
+        "10.59717/j.xinn-med.2024.100092"
       ]
     }
   ],
