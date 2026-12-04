@@ -1,8 +1,8 @@
-# 医学期刊图集 · Medical Figure Gallery
+# 医学期刊画廊 · Medical Figure Gallery
 
-**图集网址 / Website**　[https://yyiyis.github.io/medical-figure-gallery/](https://yyiyis.github.io/medical-figure-gallery/)
+**画廊网址 / Website**　[https://yyiyis.github.io/medical-figure-gallery/](https://yyiyis.github.io/medical-figure-gallery/)
 
-## 为什么做这个图集
+## 为什么做这个画廊
 
 1. 见多识广：看过很多各种各样的苹果，才能买回来苹果；看过各式各样的图，才能胸有成竹； 学生时代大量刷题也是为了见各种出题方式；
 2. 已经有很多很出色的网站了，包括展示图的画法（无论是官方还是第三方），配色（光配色就有很多网站）或者各种R包；但是没有我想要的东西：顶刊的组图风格，图片摘要，封面，以及背后更重要的是：蕴含其中的故事推进逻辑；
@@ -37,3 +37,9 @@ I also write about R on WeChat at **「我发现了一个问题」**. I’ve bee
 ## 公众号 · WeChat
 
 ![微信公众号「我发现了一个问题」](assets/codex-clipboard-6dc26e4f-cf73-408a-b88f-30ee7d731080.png)
+
+## 使用说明 · Use and reuse
+
+本画廊仅供个人学习与科研作图参考。转载或商用请遵循各图的原始许可。
+
+This gallery is for personal learning and research reference. Please follow each figure’s original licence for republication or commercial use.
