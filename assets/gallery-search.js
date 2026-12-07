@@ -4,13 +4,13 @@
   if (!title || document.querySelector('#gallery-language')) return;
 
   const exact = new Map([
-    ['排序图集', 'Sort the gallery'],
+    ['排序画廊', 'Sort the gallery'],
     ['精选优先', 'Featured first'],
     ['发表时间 · 从新到旧', 'Publication date · Newest first'],
     ['发表时间 · 从旧到新', 'Publication date · Oldest first'],
-    ['医学期刊图集', 'Medical Figure Gallery'],
+    ['医学期刊画廊', 'Medical Figure Gallery'],
     ['浏览图文摘要、正文组图和期刊封面。点图可在本页放大。', 'Browse graphical abstracts, article figures, and journal covers. Select a figure to enlarge it.'],
-    ['本图集整理已公开发表的文献图表，供个人学习与科研作图参考。每张图标明出处及适用许可，转载或商用请遵循相应条款。', 'This gallery brings together published research figures for personal study and reference. Each image lists its source and applicable licence. Follow the licence terms when reusing an image.'],
+    ['本画廊整理已公开发表的文献图表，供个人学习与科研作图参考。每张图标明出处及适用许可，转载或商用请遵循相应条款。', 'This gallery brings together published research figures for personal study and reference. Each image lists its source and applicable licence. Follow the licence terms when reusing an image.'],
     ['期刊范围', 'Journal coverage'],
     ['按学科浏览期刊。已收录的图片可在本页查看。', 'Browse journals by discipline. Available figures can be previewed here.'],
     ['查看逐刊盘点', 'View coverage by journal'],
@@ -27,7 +27,7 @@
     ['遗传学与组学', 'Genetics and Omics'], ['综合科学与生命科学', 'General and Life Sciences'],
     ['图片类别', 'Figure types'], ['全部', 'All'], ['期刊封面', 'Journal covers'],
     ['图文摘要', 'Graphical abstracts'], ['正文组图', 'Article figures'], ['全部期刊', 'All journals'],
-    ['筛选期刊', 'Filter by journal'], ['搜索图集', 'Search the gallery'],
+    ['筛选期刊', 'Filter by journal'], ['搜索画廊', 'Search the gallery'],
     ['搜索，例如 UKB、组学或桑基图', 'Search, e.g. UKB, omics, or Sankey'],
     ['清除筛选', 'Clear filters'], ['包含仅有出处的条目', 'Include source-only entries'],
     ['单栏看大图', 'Single-column view'], ['医学期刊图片', 'Medical journal figures'],
