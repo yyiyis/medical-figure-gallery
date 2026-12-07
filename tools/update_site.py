@@ -493,4 +493,30 @@ def update_editorial_presentation():
 update_editorial_presentation()
 
 
+# Keep the published Chinese name and the language switch in sync.
+old_name = '医学期刊图集'
+new_name = '医学期刊画廊'
+for tag in ('title', 'h1'):
+    document = document.replace(f'<{tag}>{old_name}</{tag}>', f'<{tag}>{new_name}</{tag}>', 1)
+for old, new in (
+    ('<p class="usage-note">本图集整理', '<p class="usage-note">本画廊整理'),
+    ('aria-label="搜索图集"', 'aria-label="搜索画廊"'),
+    ('aria-label="排序图集"', 'aria-label="排序画廊"'),
+    ('src="assets/gallery-search.js?v=editorial-picks"', 'src="assets/gallery-search.js?v=gallery-name"'),
+):
+    document = document.replace(old, new, 1)
+
+search_path = root / 'assets' / 'gallery-search.js'
+search_source = search_path.read_text(encoding='utf-8')
+renamed_search = search_source
+for old, new in (
+    (old_name, new_name),
+    ('本图集整理', '本画廊整理'),
+    ('搜索图集', '搜索画廊'),
+    ('排序图集', '排序画廊'),
+):
+    renamed_search = renamed_search.replace(f"['{old}", f"['{new}", 1)
+if renamed_search != search_source:
+    search_path.write_text(renamed_search, encoding='utf-8')
+
 page.write_text(document, encoding='utf-8')
