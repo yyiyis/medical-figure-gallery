@@ -7,29 +7,24 @@
 }
 body {line-height:1.65}
 header {
-  --photo-height: clamp(244px, 25vw, 340px);
-  --photo-width: calc(var(--photo-height) * 4 / 3);
+  --header-inset: clamp(16px, 3vw, 48px);
   position: relative;
-  isolation: isolate;
-  display: grid;
-  align-items: center;
-  min-height: var(--photo-height);
-  padding: 32px 0;
-  background: #fafbfc;
+  aspect-ratio: 4 / 3;
+  padding: var(--header-inset);
+  background: #dbe6f3 url("gallery-header.webp") center bottom / 100% auto no-repeat;
 }
-header::after {
-  content: "";
+header .wrap {
+  width: min(650px, calc(100% - 96px));
+  margin-inline: 0;
+  padding: clamp(16px, 2.5vw, 28px);
+  background: rgb(250 251 252 / 90%);
+  border: 1px solid rgb(255 255 255 / 78%);
+  border-radius: 12px;
+}
+header #gallery-language {
   position: absolute;
-  z-index: -1;
-  inset: 0 0 0 auto;
-  width: var(--photo-width);
-  background:
-    linear-gradient(to right, #fafbfc, transparent 20%),
-    url("gallery-header.webp") right center / contain no-repeat;
-  pointer-events: none;
-}
-header h1, header p {
-  max-width: calc(100% - var(--photo-width) + 22px);
+  inset-block-start: var(--header-inset);
+  inset-inline-end: var(--header-inset);
 }
 h1 {
   font-family: "Songti SC", "Noto Serif CJK SC", Georgia, serif;
@@ -37,29 +32,12 @@ h1 {
   font-weight: 700;
   letter-spacing: -.015em;
 }
-header .usage-note {
-  max-width: min(76ch, calc(100% - var(--photo-width) + 22px));
-  margin-top: 8px;
-  font-size: 13px;
-}
-@media (max-width: 760px) {
-  header {
-    display: block;
-    min-height: 0;
-    padding: 24px 0 0;
-  }
-  header::after {
-    position: static;
-    display: block;
-    width: min(100%, 448px);
-    aspect-ratio: 4 / 3;
-    margin: 12px auto 0;
-    background:
-      linear-gradient(to bottom, #fafbfc, transparent 16%),
-      url("gallery-header.webp") center / contain no-repeat;
-  }
-  header h1, header p {max-width: none}
-  header .usage-note {max-width: 76ch}
+header .usage-note {max-width: 76ch; margin-top: 8px; font-size: 13px}
+@media (max-width: 640px) {
+  header {min-height: 350px}
+  header .wrap {width: 100%}
+  header h1 {font-size: clamp(25px, 7vw, 34px)}
+  header #gallery-language {position: static}
 }
 :focus-visible {outline-color:var(--accent)}
 .scope-badge, .tags li {background:#edf1f6}
@@ -74,7 +52,6 @@ header .usage-note {
 .scope-body td:nth-child(n+2):nth-child(-n+4) {text-align:right; font-variant-numeric:tabular-nums}
 dialog::backdrop {background:rgba(20,31,46,.79)}
 @media (max-width:700px) {
-  header {padding-top:24px}
   .filters #search {width:100%}
   .extra-filters select {max-width:calc(50% - 5px); flex:1 1 calc(50% - 5px)}
 }
