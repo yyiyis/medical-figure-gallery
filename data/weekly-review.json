@@ -56,6 +56,24 @@
     ],
     [
       "abstract",
+      "European Heart Journal – Digital Health",
+      2026,
+      "Manual annotation-free cardiac phase localization in ultrasound-enhancing agent and non-contrast echocardiograms.",
+      "人群研究",
+      "",
+      "https://doi.org/10.1093/ehjdh/ztag199",
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13897112.1/ztag199_ga.webp",
+      "Patel 等 · PubMed Central 收录版",
+      "by",
+      {
+        "width": 1600,
+        "height": 1278,
+        "doi": "10.1093/ehjdh/ztag199",
+        "published": "2026-12-15"
+      }
+    ],
+    [
+      "abstract",
       "European Heart Journal Open",
       2026,
       "Predictors of long-term atrial arrhythmia recurrence following catheter AF ablation: a real-world multicentre study.",
@@ -88,6 +106,24 @@
         "height": 1117,
         "doi": "10.1093/ehjdh/ztag190",
         "published": "2026-12-14"
+      }
+    ],
+    [
+      "abstract",
+      "European Heart Journal – Digital Health",
+      2026,
+      "Arterial stiffness and machine learning analysis of finger photoplethysmography features for prediction of obstructive coronary artery disease in people with suspected chronic coronary syndrome.",
+      "心血管",
+      "",
+      "https://doi.org/10.1093/ehjdh/ztag202",
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13897115.1/ztag202_ga.webp",
+      "Hellqvist 等 · PubMed Central 收录版",
+      "by",
+      {
+        "width": 1600,
+        "height": 978,
+        "doi": "10.1093/ehjdh/ztag202",
+        "published": "2026-12-11"
       }
     ],
     [
@@ -888,45 +924,45 @@
   ],
   "scan": {
     "mode": "weekly",
-    "start": "2026-11-24",
-    "end": "2026-12-21",
-    "stamp": "2026-12-21 15:24",
+    "start": "2026-12-01",
+    "end": "2026-12-28",
+    "stamp": "2026-12-28 16:15",
     "results": [
       {
         "name": "NEJM",
         "counts": {
-          "indexed": 118,
-          "metadata_read": 118,
-          "article_type_excluded": 59,
-          "outside_topic_filter": 50,
-          "date_needs_confirmation": 3,
+          "indexed": 92,
+          "metadata_read": 92,
+          "article_type_excluded": 47,
+          "outside_topic_filter": 40,
+          "date_needs_confirmation": 2,
           "publisher_review": 1,
-          "outside_online_date": 5
+          "outside_online_date": 2
         },
         "errors": []
       },
       {
         "name": "The Lancet",
         "counts": {
-          "indexed": 146,
-          "metadata_read": 146,
-          "outside_topic_filter": 86,
-          "publisher_review": 7,
-          "article_type_excluded": 46,
-          "outside_online_date": 7
+          "indexed": 110,
+          "metadata_read": 110,
+          "article_type_excluded": 39,
+          "outside_topic_filter": 61,
+          "publisher_review": 4,
+          "outside_online_date": 6
         },
         "errors": []
       },
       {
         "name": "JAMA",
         "counts": {
-          "indexed": 287,
-          "metadata_read": 287,
-          "outside_topic_filter": 247,
-          "article_type_excluded": 22,
+          "indexed": 279,
+          "metadata_read": 279,
+          "outside_topic_filter": 239,
+          "article_type_excluded": 24,
           "publisher_review": 1,
           "date_needs_confirmation": 4,
-          "missing_pmc_version": 12,
+          "missing_pmc_version": 10,
           "licence_unconfirmed": 1
         },
         "errors": []
@@ -934,11 +970,11 @@
       {
         "name": "The BMJ",
         "counts": {
-          "indexed": 189,
-          "metadata_read": 189,
-          "outside_topic_filter": 114,
-          "article_type_excluded": 64,
-          "publisher_review": 6,
+          "indexed": 156,
+          "metadata_read": 156,
+          "outside_topic_filter": 91,
+          "article_type_excluded": 57,
+          "publisher_review": 3,
           "no_label_in_pmc": 5
         },
         "errors": []
@@ -946,22 +982,23 @@
       {
         "name": "JAMA Network Open",
         "counts": {
-          "indexed": 142,
-          "metadata_read": 142,
-          "article_type_excluded": 4,
-          "outside_topic_filter": 87,
-          "no_label_in_pmc": 51
+          "indexed": 171,
+          "metadata_read": 171,
+          "article_type_excluded": 8,
+          "outside_topic_filter": 105,
+          "publisher_review": 1,
+          "no_label_in_pmc": 57
         },
         "errors": []
       },
       {
         "name": "JAMA Internal Medicine",
         "counts": {
-          "indexed": 62,
-          "metadata_read": 62,
-          "outside_topic_filter": 46,
-          "article_type_excluded": 12,
-          "missing_pmc_version": 3,
+          "indexed": 65,
+          "metadata_read": 65,
+          "article_type_excluded": 13,
+          "outside_topic_filter": 49,
+          "missing_pmc_version": 2,
           "licence_unconfirmed": 1
         },
         "errors": []
@@ -969,10 +1006,11 @@
       {
         "name": "NEJM Evidence",
         "counts": {
-          "indexed": 14,
-          "metadata_read": 14,
-          "outside_topic_filter": 8,
-          "article_type_excluded": 5,
+          "indexed": 25,
+          "metadata_read": 25,
+          "outside_topic_filter": 14,
+          "article_type_excluded": 9,
+          "publisher_review": 1,
           "outside_online_date": 1
         },
         "errors": []
@@ -980,11 +1018,11 @@
       {
         "name": "Annals of Internal Medicine",
         "counts": {
-          "indexed": 83,
-          "metadata_read": 83,
-          "outside_topic_filter": 47,
+          "indexed": 79,
+          "metadata_read": 79,
           "article_type_excluded": 25,
-          "publisher_review": 4,
+          "outside_topic_filter": 42,
+          "publisher_review": 5,
           "outside_online_date": 7
         },
         "errors": []
@@ -992,126 +1030,126 @@
       {
         "name": "Nature Medicine",
         "counts": {
-          "indexed": 78,
-          "metadata_read": 78,
-          "outside_topic_filter": 39,
-          "article_type_excluded": 23,
+          "indexed": 76,
+          "metadata_read": 76,
+          "article_type_excluded": 22,
+          "outside_topic_filter": 38,
           "publisher_review": 3,
-          "outside_online_date": 10,
-          "no_label_in_pmc": 3
+          "outside_online_date": 11,
+          "no_label_in_pmc": 2
         },
         "errors": []
       },
       {
         "name": "PLOS Medicine",
         "counts": {
-          "indexed": 30,
-          "metadata_read": 30,
-          "outside_topic_filter": 7,
+          "indexed": 26,
+          "metadata_read": 26,
+          "outside_topic_filter": 6,
           "article_type_excluded": 4,
-          "publisher_review": 3,
+          "publisher_review": 1,
           "no_label_in_pmc": 13,
-          "licence_unconfirmed": 3
+          "licence_unconfirmed": 2
         },
         "errors": []
       },
       {
         "name": "The Lancet Regional Health – Western Pacific",
         "counts": {
-          "indexed": 6,
-          "metadata_read": 6,
+          "indexed": 8,
+          "metadata_read": 8,
           "outside_topic_filter": 1,
-          "article_type_excluded": 1,
-          "no_label_in_pmc": 4
+          "no_label_in_pmc": 7
         },
         "errors": []
       },
       {
         "name": "Cell Reports Medicine",
         "counts": {
-          "indexed": 44,
-          "metadata_read": 44,
-          "outside_topic_filter": 26,
-          "publisher_review": 15,
-          "outside_online_date": 3
+          "indexed": 45,
+          "metadata_read": 45,
+          "outside_topic_filter": 27,
+          "publisher_review": 13,
+          "outside_online_date": 5
         },
         "errors": []
       },
       {
         "name": "The Innovation Medicine",
-        "counts": {
-          "indexed": 0
-        },
-        "errors": []
+        "counts": {},
+        "errors": [
+          "TimeoutError: The read operation timed out"
+        ]
       },
       {
         "name": "eClinicalMedicine",
         "counts": {
-          "indexed": 60,
-          "metadata_read": 60,
+          "indexed": 61,
+          "metadata_read": 61,
           "outside_topic_filter": 25,
-          "article_type_excluded": 7,
-          "outside_online_date": 6,
-          "no_label_in_pmc": 22
+          "article_type_excluded": 6,
+          "outside_online_date": 11,
+          "no_label_in_pmc": 19
         },
         "errors": []
       },
       {
         "name": "BMJ Medicine",
         "counts": {
-          "indexed": 5,
-          "metadata_read": 5,
-          "outside_topic_filter": 4,
-          "no_label_in_pmc": 1
+          "indexed": 6,
+          "metadata_read": 6,
+          "publisher_review": 1,
+          "article_type_excluded": 1,
+          "outside_topic_filter": 4
         },
         "errors": []
       },
       {
         "name": "eBioMedicine",
         "counts": {
-          "indexed": 75,
-          "metadata_read": 75,
-          "outside_topic_filter": 33,
+          "indexed": 82,
+          "metadata_read": 82,
+          "outside_topic_filter": 37,
           "publisher_review": 8,
           "article_type_excluded": 3,
-          "outside_online_date": 11,
-          "no_label_in_pmc": 20
+          "outside_online_date": 20,
+          "no_label_in_pmc": 14
         },
         "errors": []
       },
       {
         "name": "The Lancet Regional Health – Europe",
         "counts": {
-          "indexed": 49,
-          "metadata_read": 49,
-          "outside_topic_filter": 19,
-          "article_type_excluded": 5,
-          "outside_online_date": 13,
-          "no_label_in_pmc": 12
+          "indexed": 47,
+          "metadata_read": 47,
+          "outside_topic_filter": 18,
+          "outside_online_date": 14,
+          "article_type_excluded": 7,
+          "no_label_in_pmc": 8
         },
         "errors": []
       },
       {
         "name": "The Lancet Regional Health – Americas",
         "counts": {
-          "indexed": 35,
-          "metadata_read": 35,
-          "outside_topic_filter": 13,
+          "indexed": 28,
+          "metadata_read": 28,
+          "outside_topic_filter": 11,
           "article_type_excluded": 4,
           "outside_online_date": 10,
-          "no_label_in_pmc": 8
+          "no_label_in_pmc": 3
         },
         "errors": []
       },
       {
         "name": "BMJ Open",
         "counts": {
-          "indexed": 339,
-          "metadata_read": 339,
-          "outside_topic_filter": 211,
-          "publisher_review": 13,
-          "article_type_excluded": 1,
-          "no_label_in_pmc": 114
+          "indexed": 397,
+          "metadata_read": 397,
+          "publisher_review": 32,
+          "outside_topic_filter": 256,
+          "article_type_excluded": 2,
+          "no_label_in_pmc": 107
         },
         "errors": []
       },
@@ -1125,9 +1163,9 @@
       {
         "name": "Communications Medicine",
         "counts": {
-          "indexed": 12,
-          "metadata_read": 12,
-          "outside_topic_filter": 10,
+          "indexed": 11,
+          "metadata_read": 11,
+          "outside_topic_filter": 9,
           "no_label_in_pmc": 2
         },
         "errors": []
@@ -1135,9 +1173,9 @@
       {
         "name": "Nature Reviews Disease Primers",
         "counts": {
-          "indexed": 9,
-          "metadata_read": 9,
-          "outside_topic_filter": 7,
+          "indexed": 8,
+          "metadata_read": 8,
+          "outside_topic_filter": 6,
           "article_type_excluded": 2
         },
         "errors": []
@@ -1145,13 +1183,13 @@
       {
         "name": "European Heart Journal",
         "counts": {
-          "indexed": 151,
-          "metadata_read": 151,
-          "outside_topic_filter": 108,
+          "indexed": 145,
+          "metadata_read": 145,
+          "outside_topic_filter": 99,
+          "article_type_excluded": 7,
           "publisher_review": 18,
-          "article_type_excluded": 8,
-          "date_needs_confirmation": 8,
-          "outside_online_date": 8,
+          "date_needs_confirmation": 10,
+          "outside_online_date": 10,
           "licence_unconfirmed": 1
         },
         "errors": []
@@ -1159,23 +1197,23 @@
       {
         "name": "European Journal of Preventive Cardiology",
         "counts": {
-          "indexed": 52,
-          "metadata_read": 52,
-          "outside_topic_filter": 22,
-          "publisher_review": 14,
-          "article_type_excluded": 6,
+          "indexed": 56,
+          "metadata_read": 56,
+          "publisher_review": 16,
+          "outside_topic_filter": 23,
+          "article_type_excluded": 7,
           "date_needs_confirmation": 9,
-          "licence_unconfirmed": 1
+          "outside_online_date": 1
         },
         "errors": []
       },
       {
         "name": "European Heart Journal – Digital Health",
         "counts": {
-          "indexed": 23,
-          "metadata_read": 23,
-          "outside_topic_filter": 4,
-          "outside_online_date": 10,
+          "indexed": 27,
+          "metadata_read": 27,
+          "outside_online_date": 13,
+          "outside_topic_filter": 5,
           "candidate": 9
         },
         "errors": []
@@ -1183,34 +1221,36 @@
       {
         "name": "European Heart Journal Open",
         "counts": {
-          "indexed": 9,
-          "metadata_read": 9,
-          "article_type_excluded": 2,
-          "candidate": 7
+          "indexed": 6,
+          "metadata_read": 6,
+          "article_type_excluded": 1,
+          "candidate": 5
         },
         "errors": []
       },
       {
         "name": "European Heart Journal – Quality of Care and Clinical Outcomes",
         "counts": {
-          "indexed": 12,
-          "metadata_read": 12,
-          "outside_topic_filter": 7,
-          "publisher_review": 4,
-          "article_type_excluded": 1
+          "indexed": 32,
+          "metadata_read": 32,
+          "outside_topic_filter": 16,
+          "publisher_review": 3,
+          "article_type_excluded": 6,
+          "date_needs_confirmation": 5,
+          "outside_online_date": 2
         },
         "errors": []
       },
       {
         "name": "JACC",
         "counts": {
-          "indexed": 52,
-          "metadata_read": 52,
-          "publisher_review": 3,
-          "article_type_excluded": 25,
-          "outside_topic_filter": 16,
+          "indexed": 141,
+          "metadata_read": 141,
+          "article_type_excluded": 23,
+          "outside_topic_filter": 91,
+          "publisher_review": 17,
           "date_needs_confirmation": 1,
-          "outside_online_date": 6,
+          "outside_online_date": 8,
           "licence_unconfirmed": 1
         },
         "errors": []
@@ -1218,14 +1258,14 @@
       {
         "name": "JACC: Advances",
         "counts": {
-          "indexed": 71,
-          "metadata_read": 71,
+          "indexed": 61,
+          "metadata_read": 61,
+          "outside_topic_filter": 18,
           "publisher_review": 8,
-          "outside_topic_filter": 19,
-          "article_type_excluded": 23,
+          "article_type_excluded": 19,
           "date_needs_confirmation": 2,
           "outside_online_date": 4,
-          "candidate": 15
+          "candidate": 10
         },
         "errors": []
       },
@@ -1244,11 +1284,11 @@
       {
         "name": "JACC: Heart Failure",
         "counts": {
-          "indexed": 49,
-          "metadata_read": 49,
-          "outside_topic_filter": 16,
+          "indexed": 44,
+          "metadata_read": 44,
+          "outside_topic_filter": 12,
           "article_type_excluded": 18,
-          "publisher_review": 4,
+          "publisher_review": 3,
           "outside_online_date": 11
         },
         "errors": []
@@ -1256,12 +1296,12 @@
       {
         "name": "Circulation",
         "counts": {
-          "indexed": 85,
-          "metadata_read": 85,
-          "outside_topic_filter": 34,
-          "article_type_excluded": 26,
-          "publisher_review": 9,
-          "outside_online_date": 14,
+          "indexed": 89,
+          "metadata_read": 89,
+          "outside_topic_filter": 32,
+          "publisher_review": 10,
+          "article_type_excluded": 29,
+          "outside_online_date": 16,
           "licence_unconfirmed": 2
         },
         "errors": []
@@ -1271,45 +1311,46 @@
         "counts": {
           "indexed": 130,
           "metadata_read": 130,
-          "publisher_review": 56,
-          "outside_topic_filter": 34,
-          "article_type_excluded": 22,
-          "outside_online_date": 18
+          "publisher_review": 45,
+          "outside_topic_filter": 33,
+          "article_type_excluded": 23,
+          "outside_online_date": 29
         },
         "errors": []
       },
       {
         "name": "Heart",
         "counts": {
-          "indexed": 42,
-          "metadata_read": 42,
-          "article_type_excluded": 11,
-          "outside_topic_filter": 12,
-          "publisher_review": 19
+          "indexed": 73,
+          "metadata_read": 73,
+          "publisher_review": 47,
+          "outside_topic_filter": 13,
+          "article_type_excluded": 10,
+          "no_label_in_pmc": 3
         },
         "errors": []
       },
       {
         "name": "JAMA Cardiology",
         "counts": {
-          "indexed": 53,
-          "metadata_read": 53,
-          "outside_topic_filter": 35,
-          "article_type_excluded": 7,
-          "publisher_review": 1,
+          "indexed": 48,
+          "metadata_read": 48,
+          "publisher_review": 2,
+          "outside_topic_filter": 34,
+          "article_type_excluded": 3,
           "no_label_in_pmc": 1,
-          "missing_pmc_version": 9
+          "missing_pmc_version": 8
         },
         "errors": []
       },
       {
         "name": "JACC: Asia",
         "counts": {
-          "indexed": 44,
-          "metadata_read": 44,
-          "publisher_review": 4,
-          "article_type_excluded": 18,
-          "outside_topic_filter": 7,
+          "indexed": 40,
+          "metadata_read": 40,
+          "publisher_review": 3,
+          "article_type_excluded": 16,
+          "outside_topic_filter": 6,
           "outside_online_date": 11,
           "candidate": 4
         },
@@ -1318,10 +1359,10 @@
       {
         "name": "JACC: Cardiovascular Imaging",
         "counts": {
-          "indexed": 36,
-          "metadata_read": 36,
+          "indexed": 35,
+          "metadata_read": 35,
           "publisher_review": 2,
-          "article_type_excluded": 23,
+          "article_type_excluded": 22,
           "outside_topic_filter": 6,
           "outside_online_date": 5
         },
@@ -1330,10 +1371,10 @@
       {
         "name": "JACC: Clinical Electrophysiology",
         "counts": {
-          "indexed": 17,
-          "metadata_read": 17,
+          "indexed": 16,
+          "metadata_read": 16,
           "outside_topic_filter": 3,
-          "article_type_excluded": 5,
+          "article_type_excluded": 4,
           "publisher_review": 9
         },
         "errors": []
@@ -1341,24 +1382,25 @@
       {
         "name": "European Journal of Heart Failure",
         "counts": {
-          "indexed": 123,
-          "metadata_read": 123,
-          "article_type_excluded": 31,
-          "outside_topic_filter": 36,
-          "publisher_review": 8,
-          "date_needs_confirmation": 47,
-          "outside_online_date": 1
+          "indexed": 156,
+          "metadata_read": 156,
+          "publisher_review": 5,
+          "outside_topic_filter": 44,
+          "article_type_excluded": 39,
+          "date_needs_confirmation": 63,
+          "missing_pmc_version": 3,
+          "outside_online_date": 2
         },
         "errors": []
       },
       {
         "name": "Hypertension",
         "counts": {
-          "indexed": 25,
-          "metadata_read": 25,
-          "outside_topic_filter": 11,
-          "article_type_excluded": 5,
-          "publisher_review": 5,
+          "indexed": 21,
+          "metadata_read": 21,
+          "outside_topic_filter": 9,
+          "article_type_excluded": 4,
+          "publisher_review": 4,
           "outside_online_date": 3,
           "licence_unconfirmed": 1
         },
@@ -1369,22 +1411,22 @@
         "counts": {
           "indexed": 22,
           "metadata_read": 22,
-          "publisher_review": 6,
-          "article_type_excluded": 7,
+          "publisher_review": 5,
           "outside_topic_filter": 3,
-          "outside_online_date": 5,
-          "no_label_in_pmc": 1
+          "article_type_excluded": 7,
+          "outside_online_date": 6,
+          "licence_unconfirmed": 1
         },
         "errors": []
       },
       {
         "name": "Nature Cardiovascular Research",
         "counts": {
-          "indexed": 33,
-          "metadata_read": 33,
-          "outside_topic_filter": 25,
+          "indexed": 36,
+          "metadata_read": 36,
+          "article_type_excluded": 8,
+          "outside_topic_filter": 26,
           "publisher_review": 1,
-          "article_type_excluded": 6,
           "outside_online_date": 1
         },
         "errors": []
@@ -1392,21 +1434,21 @@
       {
         "name": "European Heart Journal – Cardiovascular Imaging",
         "counts": {
-          "indexed": 37,
-          "metadata_read": 37,
-          "outside_topic_filter": 24,
+          "indexed": 46,
+          "metadata_read": 46,
+          "outside_topic_filter": 30,
           "article_type_excluded": 8,
-          "publisher_review": 5
+          "publisher_review": 8
         },
         "errors": []
       },
       {
         "name": "Nature Reviews Cardiology",
         "counts": {
-          "indexed": 13,
-          "metadata_read": 13,
+          "indexed": 14,
+          "metadata_read": 14,
+          "article_type_excluded": 3,
           "outside_topic_filter": 9,
-          "article_type_excluded": 2,
           "outside_online_date": 2
         },
         "errors": []
@@ -1414,11 +1456,11 @@
       {
         "name": "The Lancet Public Health",
         "counts": {
-          "indexed": 23,
-          "metadata_read": 23,
+          "indexed": 25,
+          "metadata_read": 25,
+          "article_type_excluded": 5,
           "outside_topic_filter": 12,
-          "publisher_review": 2,
-          "article_type_excluded": 4,
+          "publisher_review": 3,
           "date_needs_confirmation": 2,
           "outside_online_date": 3
         },
@@ -1434,11 +1476,11 @@
       {
         "name": "American Journal of Epidemiology",
         "counts": {
-          "indexed": 66,
-          "metadata_read": 66,
-          "publisher_review": 12,
-          "outside_topic_filter": 31,
-          "article_type_excluded": 4,
+          "indexed": 62,
+          "metadata_read": 62,
+          "outside_topic_filter": 29,
+          "publisher_review": 11,
+          "article_type_excluded": 3,
           "date_needs_confirmation": 6,
           "outside_online_date": 11,
           "missing_pmc_version": 1,
@@ -1451,17 +1493,17 @@
         "counts": {
           "indexed": 8,
           "metadata_read": 8,
-          "publisher_review": 1,
-          "outside_topic_filter": 7
+          "outside_topic_filter": 7,
+          "publisher_review": 1
         },
         "errors": []
       },
       {
         "name": "European Journal of Epidemiology",
         "counts": {
-          "indexed": 13,
-          "metadata_read": 13,
-          "article_type_excluded": 4,
+          "indexed": 12,
+          "metadata_read": 12,
+          "article_type_excluded": 3,
           "outside_topic_filter": 5,
           "outside_online_date": 4
         },
@@ -1470,11 +1512,12 @@
       {
         "name": "Journal of Epidemiology and Community Health",
         "counts": {
-          "indexed": 22,
-          "metadata_read": 22,
-          "outside_topic_filter": 12,
-          "publisher_review": 6,
-          "article_type_excluded": 3,
+          "indexed": 44,
+          "metadata_read": 44,
+          "article_type_excluded": 4,
+          "outside_topic_filter": 22,
+          "publisher_review": 15,
+          "no_label_in_pmc": 2,
           "licence_unconfirmed": 1
         },
         "errors": []
@@ -1482,21 +1525,21 @@
       {
         "name": "BMJ Global Health",
         "counts": {
-          "indexed": 22,
-          "metadata_read": 22,
-          "outside_topic_filter": 19,
-          "publisher_review": 1,
-          "no_label_in_pmc": 2
+          "indexed": 16,
+          "metadata_read": 16,
+          "outside_topic_filter": 14,
+          "licence_unconfirmed": 1,
+          "no_label_in_pmc": 1
         },
         "errors": []
       },
       {
         "name": "Social Science & Medicine",
         "counts": {
-          "indexed": 155,
-          "metadata_read": 155,
-          "publisher_review": 11,
-          "outside_topic_filter": 122,
+          "indexed": 139,
+          "metadata_read": 139,
+          "outside_topic_filter": 110,
+          "publisher_review": 7,
           "article_type_excluded": 4,
           "outside_online_date": 18
         },
@@ -1505,11 +1548,11 @@
       {
         "name": "Journal of Clinical Epidemiology",
         "counts": {
-          "indexed": 78,
-          "metadata_read": 78,
+          "indexed": 82,
+          "metadata_read": 82,
           "outside_topic_filter": 61,
-          "publisher_review": 7,
-          "article_type_excluded": 4,
+          "article_type_excluded": 7,
+          "publisher_review": 8,
           "outside_online_date": 5,
           "licence_unconfirmed": 1
         },
@@ -1518,30 +1561,28 @@
       {
         "name": "JAMA Health Forum",
         "counts": {
-          "indexed": 19,
-          "metadata_read": 19,
-          "outside_topic_filter": 14,
+          "indexed": 23,
+          "metadata_read": 23,
+          "outside_topic_filter": 18,
           "no_label_in_pmc": 5
         },
         "errors": []
       },
       {
         "name": "Nature Health",
-        "counts": {
-          "indexed": 3,
-          "metadata_read": 3,
-          "publisher_review": 3
-        },
-        "errors": []
+        "counts": {},
+        "errors": [
+          "TimeoutError: The read operation timed out"
+        ]
       },
       {
         "name": "The Lancet Global Health",
         "counts": {
-          "indexed": 29,
-          "metadata_read": 29,
+          "indexed": 28,
+          "metadata_read": 28,
+          "outside_topic_filter": 14,
           "article_type_excluded": 5,
-          "outside_topic_filter": 13,
-          "publisher_review": 4,
+          "publisher_review": 2,
           "outside_online_date": 7
         },
         "errors": []
@@ -1549,10 +1590,11 @@
       {
         "name": "Nature Human Behaviour",
         "counts": {
-          "indexed": 30,
-          "metadata_read": 30,
-          "article_type_excluded": 3,
-          "outside_topic_filter": 26,
+          "indexed": 28,
+          "metadata_read": 28,
+          "article_type_excluded": 2,
+          "outside_topic_filter": 24,
+          "publisher_review": 1,
           "outside_online_date": 1
         },
         "errors": []
@@ -1560,9 +1602,9 @@
       {
         "name": "The Lancet Planetary Health",
         "counts": {
-          "indexed": 11,
-          "metadata_read": 11,
-          "outside_topic_filter": 8,
+          "indexed": 14,
+          "metadata_read": 14,
+          "outside_topic_filter": 11,
           "article_type_excluded": 2,
           "publisher_review": 1
         },
@@ -1571,12 +1613,12 @@
       {
         "name": "Environment International",
         "counts": {
-          "indexed": 59,
-          "metadata_read": 59,
-          "outside_topic_filter": 32,
+          "indexed": 68,
+          "metadata_read": 68,
+          "outside_topic_filter": 35,
           "publisher_review": 14,
           "article_type_excluded": 3,
-          "outside_online_date": 10
+          "outside_online_date": 16
         },
         "errors": []
       },
@@ -1603,9 +1645,9 @@
         "counts": {
           "indexed": 16,
           "metadata_read": 16,
-          "outside_online_date": 11,
+          "outside_online_date": 13,
           "outside_topic_filter": 1,
-          "no_label_in_pmc": 4
+          "no_label_in_pmc": 2
         },
         "errors": []
       },
@@ -1631,11 +1673,11 @@
       {
         "name": "Environmental Research",
         "counts": {
-          "indexed": 411,
-          "metadata_read": 411,
-          "outside_topic_filter": 361,
-          "article_type_excluded": 11,
-          "publisher_review": 20,
+          "indexed": 404,
+          "metadata_read": 404,
+          "outside_topic_filter": 353,
+          "publisher_review": 19,
+          "article_type_excluded": 13,
           "outside_online_date": 19
         },
         "errors": []
@@ -1643,13 +1685,12 @@
       {
         "name": "Environmental Science & Technology",
         "counts": {
-          "indexed": 360,
-          "metadata_read": 360,
-          "outside_topic_filter": 337,
-          "article_type_excluded": 5,
-          "publisher_review": 2,
-          "date_needs_confirmation": 13,
-          "image_unavailable_or_small": 1,
+          "indexed": 310,
+          "metadata_read": 310,
+          "outside_topic_filter": 289,
+          "publisher_review": 1,
+          "article_type_excluded": 4,
+          "date_needs_confirmation": 14,
           "outside_online_date": 2
         },
         "errors": []
@@ -1664,48 +1705,40 @@
       {
         "name": "Nature Aging",
         "counts": {
-          "indexed": 31,
-          "metadata_read": 31,
-          "outside_topic_filter": 23,
+          "indexed": 34,
+          "metadata_read": 34,
+          "article_type_excluded": 2,
+          "outside_topic_filter": 25,
           "publisher_review": 4,
-          "article_type_excluded": 1,
-          "outside_online_date": 2,
-          "no_label_in_pmc": 1
+          "outside_online_date": 3
         },
         "errors": []
       },
       {
         "name": "The Lancet Healthy Longevity",
         "counts": {
-          "indexed": 16,
-          "metadata_read": 16,
-          "outside_topic_filter": 6,
-          "article_type_excluded": 6,
-          "publisher_review": 4
+          "indexed": 14,
+          "metadata_read": 14,
+          "publisher_review": 5,
+          "article_type_excluded": 3,
+          "outside_topic_filter": 6
         },
         "errors": []
       },
       {
         "name": "Age and Ageing",
         "counts": {
-          "indexed": 17,
-          "metadata_read": 17,
-          "outside_topic_filter": 9,
-          "article_type_excluded": 1,
-          "date_needs_confirmation": 2,
-          "image_unavailable_or_small": 1,
-          "no_label_in_pmc": 3,
-          "candidate": 1
+          "indexed": 0
         },
         "errors": []
       },
       {
         "name": "GeroScience",
         "counts": {
-          "indexed": 106,
-          "metadata_read": 106,
-          "publisher_review": 23,
-          "outside_topic_filter": 40,
+          "indexed": 94,
+          "metadata_read": 94,
+          "publisher_review": 16,
+          "outside_topic_filter": 35,
           "outside_online_date": 43
         },
         "errors": []
@@ -1713,21 +1746,22 @@
       {
         "name": "Aging Cell",
         "counts": {
-          "indexed": 56,
-          "metadata_read": 56,
-          "outside_topic_filter": 35,
+          "indexed": 61,
+          "metadata_read": 61,
+          "outside_topic_filter": 39,
           "article_type_excluded": 4,
-          "image_unavailable_or_small": 17
+          "image_unavailable_or_small": 13,
+          "outside_online_date": 5
         },
         "errors": []
       },
       {
         "name": "npj Aging",
         "counts": {
-          "indexed": 5,
-          "metadata_read": 5,
+          "indexed": 7,
+          "metadata_read": 7,
+          "outside_topic_filter": 3,
           "article_type_excluded": 3,
-          "outside_topic_filter": 1,
           "no_label_in_pmc": 1
         },
         "errors": []
@@ -1735,11 +1769,11 @@
       {
         "name": "Metabolism",
         "counts": {
-          "indexed": 62,
-          "metadata_read": 62,
-          "publisher_review": 11,
-          "article_type_excluded": 15,
-          "outside_topic_filter": 33,
+          "indexed": 60,
+          "metadata_read": 60,
+          "publisher_review": 10,
+          "outside_topic_filter": 34,
+          "article_type_excluded": 13,
           "outside_online_date": 3
         },
         "errors": []
@@ -1747,11 +1781,11 @@
       {
         "name": "Cell Metabolism",
         "counts": {
-          "indexed": 32,
-          "metadata_read": 32,
-          "outside_topic_filter": 20,
-          "publisher_review": 2,
+          "indexed": 37,
+          "metadata_read": 37,
+          "outside_topic_filter": 25,
           "article_type_excluded": 9,
+          "publisher_review": 2,
           "outside_online_date": 1
         },
         "errors": []
@@ -1759,12 +1793,11 @@
       {
         "name": "Nature Metabolism",
         "counts": {
-          "indexed": 22,
-          "metadata_read": 22,
+          "indexed": 24,
+          "metadata_read": 24,
+          "article_type_excluded": 8,
           "outside_topic_filter": 13,
-          "article_type_excluded": 6,
-          "publisher_review": 1,
-          "outside_online_date": 1,
+          "outside_online_date": 2,
           "no_label_in_pmc": 1
         },
         "errors": []
@@ -1772,11 +1805,11 @@
       {
         "name": "The Lancet Diabetes & Endocrinology",
         "counts": {
-          "indexed": 23,
-          "metadata_read": 23,
-          "outside_topic_filter": 12,
+          "indexed": 19,
+          "metadata_read": 19,
+          "outside_topic_filter": 9,
           "publisher_review": 1,
-          "article_type_excluded": 6,
+          "article_type_excluded": 5,
           "outside_online_date": 4
         },
         "errors": []
@@ -1786,9 +1819,9 @@
         "counts": {
           "indexed": 45,
           "metadata_read": 45,
+          "publisher_review": 5,
           "outside_topic_filter": 15,
-          "article_type_excluded": 22,
-          "publisher_review": 4,
+          "article_type_excluded": 21,
           "date_needs_confirmation": 2,
           "missing_pmc_version": 1,
           "licence_unconfirmed": 1
@@ -1798,11 +1831,11 @@
       {
         "name": "Alzheimer’s & Dementia",
         "counts": {
-          "indexed": 1748,
-          "metadata_read": 1748,
-          "outside_topic_filter": 439,
+          "indexed": 33,
+          "metadata_read": 33,
+          "outside_topic_filter": 8,
           "article_type_excluded": 3,
-          "no_label_in_pmc": 1306
+          "no_label_in_pmc": 22
         },
         "errors": []
       },
@@ -1811,11 +1844,10 @@
         "counts": {
           "indexed": 34,
           "metadata_read": 34,
-          "outside_topic_filter": 15,
+          "outside_topic_filter": 16,
           "article_type_excluded": 6,
           "publisher_review": 1,
           "missing_pmc_version": 9,
-          "no_label_in_pmc": 1,
           "outside_online_date": 1,
           "licence_unconfirmed": 1
         },
@@ -1824,9 +1856,9 @@
       {
         "name": "The Lancet Neurology",
         "counts": {
-          "indexed": 30,
-          "metadata_read": 30,
-          "outside_topic_filter": 17,
+          "indexed": 26,
+          "metadata_read": 26,
+          "outside_topic_filter": 13,
           "publisher_review": 2,
           "date_needs_confirmation": 2,
           "article_type_excluded": 8,
@@ -1844,22 +1876,23 @@
       {
         "name": "Thorax",
         "counts": {
-          "indexed": 46,
-          "metadata_read": 46,
-          "publisher_review": 11,
-          "article_type_excluded": 21,
-          "outside_topic_filter": 14
+          "indexed": 63,
+          "metadata_read": 63,
+          "article_type_excluded": 22,
+          "publisher_review": 17,
+          "outside_topic_filter": 21,
+          "no_label_in_pmc": 3
         },
         "errors": []
       },
       {
         "name": "European Respiratory Journal",
         "counts": {
-          "indexed": 57,
-          "metadata_read": 57,
-          "article_type_excluded": 28,
-          "outside_topic_filter": 14,
-          "publisher_review": 12,
+          "indexed": 58,
+          "metadata_read": 58,
+          "publisher_review": 13,
+          "outside_topic_filter": 16,
+          "article_type_excluded": 26,
           "no_label_in_pmc": 1,
           "candidate": 2
         },
@@ -1868,9 +1901,9 @@
       {
         "name": "American Journal of Respiratory and Critical Care Medicine",
         "counts": {
-          "indexed": 99,
-          "metadata_read": 99,
-          "outside_topic_filter": 68,
+          "indexed": 100,
+          "metadata_read": 100,
+          "outside_topic_filter": 69,
           "publisher_review": 3,
           "article_type_excluded": 22,
           "date_needs_confirmation": 2,
@@ -1882,11 +1915,11 @@
       {
         "name": "The Lancet Respiratory Medicine",
         "counts": {
-          "indexed": 39,
-          "metadata_read": 39,
-          "outside_topic_filter": 25,
+          "indexed": 34,
+          "metadata_read": 34,
+          "outside_topic_filter": 22,
           "article_type_excluded": 8,
-          "publisher_review": 3,
+          "publisher_review": 1,
           "outside_online_date": 3
         },
         "errors": []
@@ -1906,20 +1939,23 @@
       {
         "name": "Clinical Infectious Diseases",
         "counts": {
-          "indexed": 45,
-          "metadata_read": 45,
-          "outside_topic_filter": 35,
+          "indexed": 89,
+          "metadata_read": 89,
+          "outside_topic_filter": 64,
           "publisher_review": 9,
-          "article_type_excluded": 1
+          "date_needs_confirmation": 6,
+          "article_type_excluded": 4,
+          "outside_online_date": 5,
+          "licence_unconfirmed": 1
         },
         "errors": []
       },
       {
         "name": "The Lancet Digital Health",
         "counts": {
-          "indexed": 24,
-          "metadata_read": 24,
-          "outside_topic_filter": 15,
+          "indexed": 22,
+          "metadata_read": 22,
+          "outside_topic_filter": 13,
           "publisher_review": 1,
           "article_type_excluded": 4,
           "outside_online_date": 4
@@ -1929,10 +1965,11 @@
       {
         "name": "npj Digital Medicine",
         "counts": {
-          "indexed": 23,
-          "metadata_read": 23,
-          "article_type_excluded": 11,
-          "outside_topic_filter": 11,
+          "indexed": 27,
+          "metadata_read": 27,
+          "publisher_review": 1,
+          "article_type_excluded": 13,
+          "outside_topic_filter": 12,
           "no_label_in_pmc": 1
         },
         "errors": []
@@ -1940,32 +1977,32 @@
       {
         "name": "PLOS Digital Health",
         "counts": {
-          "indexed": 41,
-          "metadata_read": 41,
-          "outside_topic_filter": 30,
+          "indexed": 40,
+          "metadata_read": 40,
+          "outside_topic_filter": 28,
           "article_type_excluded": 1,
-          "no_label_in_pmc": 10
+          "no_label_in_pmc": 11
         },
         "errors": []
       },
       {
         "name": "Journal of Medical Internet Research",
         "counts": {
-          "indexed": 125,
-          "metadata_read": 125,
-          "outside_topic_filter": 92,
-          "article_type_excluded": 13,
+          "indexed": 120,
+          "metadata_read": 120,
+          "outside_topic_filter": 86,
+          "article_type_excluded": 12,
           "publisher_review": 2,
-          "no_label_in_pmc": 18
+          "no_label_in_pmc": 20
         },
         "errors": []
       },
       {
         "name": "Nature Biomedical Engineering",
         "counts": {
-          "indexed": 34,
-          "metadata_read": 34,
-          "outside_topic_filter": 24,
+          "indexed": 36,
+          "metadata_read": 36,
+          "outside_topic_filter": 26,
           "article_type_excluded": 7,
           "publisher_review": 1,
           "outside_online_date": 2
@@ -1975,13 +2012,13 @@
       {
         "name": "Nature Genetics",
         "counts": {
-          "indexed": 56,
-          "metadata_read": 56,
-          "article_type_excluded": 2,
-          "publisher_review": 5,
-          "outside_topic_filter": 43,
-          "outside_online_date": 4,
-          "no_label_in_pmc": 2
+          "indexed": 62,
+          "metadata_read": 62,
+          "article_type_excluded": 3,
+          "publisher_review": 6,
+          "outside_topic_filter": 47,
+          "outside_online_date": 5,
+          "no_label_in_pmc": 1
         },
         "errors": []
       },
@@ -2002,16 +2039,17 @@
         "counts": {
           "indexed": 3,
           "metadata_read": 3,
-          "no_label_in_pmc": 3
+          "outside_topic_filter": 1,
+          "no_label_in_pmc": 2
         },
         "errors": []
       },
       {
         "name": "Genome Biology",
         "counts": {
-          "indexed": 3,
-          "metadata_read": 3,
-          "outside_topic_filter": 2,
+          "indexed": 6,
+          "metadata_read": 6,
+          "outside_topic_filter": 5,
           "article_type_excluded": 1
         },
         "errors": []
@@ -2021,21 +2059,20 @@
         "counts": {
           "indexed": 9,
           "metadata_read": 9,
-          "outside_topic_filter": 5,
+          "outside_topic_filter": 6,
           "article_type_excluded": 1,
-          "no_label_in_pmc": 3
+          "no_label_in_pmc": 2
         },
         "errors": []
       },
       {
         "name": "Journal of Proteome Research",
         "counts": {
-          "indexed": 73,
-          "metadata_read": 73,
-          "outside_topic_filter": 51,
-          "publisher_review": 11,
+          "indexed": 67,
+          "metadata_read": 67,
+          "publisher_review": 9,
+          "outside_topic_filter": 48,
           "date_needs_confirmation": 8,
-          "article_type_excluded": 1,
           "missing_pmc_version": 1,
           "outside_online_date": 1
         },
@@ -2044,11 +2081,11 @@
       {
         "name": "Nature",
         "counts": {
-          "indexed": 436,
-          "metadata_read": 436,
-          "article_type_excluded": 263,
-          "outside_topic_filter": 164,
+          "indexed": 447,
+          "metadata_read": 447,
+          "article_type_excluded": 262,
           "publisher_review": 4,
+          "outside_topic_filter": 176,
           "outside_online_date": 5
         },
         "errors": []
@@ -2056,45 +2093,45 @@
       {
         "name": "Science",
         "counts": {
-          "indexed": 168,
-          "metadata_read": 168,
-          "article_type_excluded": 68,
-          "outside_topic_filter": 98,
-          "publisher_review": 2
+          "indexed": 174,
+          "metadata_read": 174,
+          "article_type_excluded": 73,
+          "outside_topic_filter": 100,
+          "outside_online_date": 1
         },
         "errors": []
       },
       {
         "name": "Cell",
         "counts": {
-          "indexed": 65,
-          "metadata_read": 65,
-          "outside_topic_filter": 51,
-          "publisher_review": 2,
-          "article_type_excluded": 8,
-          "outside_online_date": 4
+          "indexed": 74,
+          "metadata_read": 74,
+          "publisher_review": 3,
+          "outside_topic_filter": 59,
+          "article_type_excluded": 7,
+          "outside_online_date": 5
         },
         "errors": []
       },
       {
         "name": "Nature Communications",
         "counts": {
-          "indexed": 234,
-          "metadata_read": 234,
-          "outside_topic_filter": 159,
-          "article_type_excluded": 64,
-          "no_label_in_pmc": 11
+          "indexed": 220,
+          "metadata_read": 220,
+          "outside_topic_filter": 172,
+          "article_type_excluded": 39,
+          "no_label_in_pmc": 9
         },
         "errors": []
       },
       {
         "name": "Science Advances",
         "counts": {
-          "indexed": 332,
-          "metadata_read": 332,
-          "article_type_excluded": 10,
-          "outside_topic_filter": 311,
-          "no_label_in_pmc": 11
+          "indexed": 246,
+          "metadata_read": 246,
+          "article_type_excluded": 9,
+          "outside_topic_filter": 231,
+          "no_label_in_pmc": 6
         },
         "errors": []
       },
@@ -2118,12 +2155,12 @@
       {
         "name": "JAMA Pediatrics",
         "counts": {
-          "indexed": 43,
-          "metadata_read": 43,
-          "outside_topic_filter": 30,
+          "indexed": 48,
+          "metadata_read": 48,
+          "outside_topic_filter": 33,
           "publisher_review": 1,
           "article_type_excluded": 3,
-          "missing_pmc_version": 8,
+          "missing_pmc_version": 10,
           "outside_online_date": 1
         },
         "errors": []
@@ -2131,11 +2168,11 @@
       {
         "name": "The Lancet Child & Adolescent Health",
         "counts": {
-          "indexed": 28,
-          "metadata_read": 28,
-          "outside_topic_filter": 14,
+          "indexed": 25,
+          "metadata_read": 25,
+          "outside_topic_filter": 12,
           "publisher_review": 1,
-          "article_type_excluded": 10,
+          "article_type_excluded": 9,
           "outside_online_date": 3
         },
         "errors": []
@@ -2150,11 +2187,11 @@
       {
         "name": "The Lancet Psychiatry",
         "counts": {
-          "indexed": 30,
-          "metadata_read": 30,
+          "indexed": 27,
+          "metadata_read": 27,
           "outside_topic_filter": 13,
           "publisher_review": 1,
-          "article_type_excluded": 14,
+          "article_type_excluded": 11,
           "date_needs_confirmation": 1,
           "outside_online_date": 1
         },
@@ -2165,9 +2202,9 @@
         "counts": {
           "indexed": 39,
           "metadata_read": 39,
-          "outside_topic_filter": 30,
+          "outside_topic_filter": 32,
           "article_type_excluded": 4,
-          "missing_pmc_version": 4,
+          "missing_pmc_version": 2,
           "outside_online_date": 1
         },
         "errors": []
@@ -2175,10 +2212,10 @@
       {
         "name": "The Lancet Oncology",
         "counts": {
-          "indexed": 68,
-          "metadata_read": 68,
-          "outside_topic_filter": 40,
+          "indexed": 63,
+          "metadata_read": 63,
           "publisher_review": 2,
+          "outside_topic_filter": 35,
           "date_needs_confirmation": 3,
           "article_type_excluded": 19,
           "outside_online_date": 4
@@ -2190,16 +2227,16 @@
         "counts": {
           "indexed": 49,
           "metadata_read": 49,
+          "article_type_excluded": 4,
           "outside_topic_filter": 39,
-          "article_type_excluded": 3,
           "date_needs_confirmation": 1,
-          "missing_pmc_version": 5,
+          "missing_pmc_version": 4,
           "no_label_in_pmc": 1
         },
         "errors": []
       }
     ],
-    "candidates": 36
+    "candidates": 30
   },
   "decisions": {
     "10.1016/j.jacadv.2026.103490": {
